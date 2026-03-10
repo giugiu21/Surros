@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20260310-1004-Experimental"
+	Name="hack3"
+	Generator="ctest-3.22.1"
+	CompilerName="/usr/bin/g++"
+	CompilerVersion="11.4.0"
+	OSName="Linux"
+	Hostname="hack3"
+	OSRelease="6.8.0-101-generic"
+	OSVersion="#101~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Feb 11 13:19:54 UTC "
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="GenuineIntel"
+	VendorID="Intel Corporation"
+	FamilyID="6"
+	ModelID="158"
+	ProcessorCacheSize="6144"
+	NumberOfLogicalCPU="4"
+	NumberOfPhysicalCPU="4"
+	TotalVirtualMemory="2047"
+	TotalPhysicalMemory="15856"
+	LogicalProcessorsPerPhysical="1"
+	ProcessorClockFrequency="3697.88"
+	>
+	<Testing>
+		<StartDateTime>Mar 10 11:35 CET</StartDateTime>
+		<StartTestTime>1773138929</StartTestTime>
+		<TestList/>
+		<EndDateTime>Mar 10 11:35 CET</EndDateTime>
+		<EndTestTime>1773138929</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>
