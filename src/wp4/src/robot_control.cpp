@@ -32,6 +32,7 @@ int main(int argc, char** argv) {
     Size original_size = img.size();
     resize(img, img, original_size/3);
     imshow("Test", img);
+    c
 
     cvtColor(img, img, cv::COLOR_BGR2HSV);
 
