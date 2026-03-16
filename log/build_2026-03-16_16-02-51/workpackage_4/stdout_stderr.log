@@ -1,0 +1,25 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/robot_control.dir/src/robot_control.cpp.o[0m
+[100%] [32m[1mLinking CXX executable robot_control[0m
+[100%] Built target robot_control
+-- Install configuration: ""
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/launch
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/launch/launch_robot_control.launch.py
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/launch/.gitkeep
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/lib/workpackage_4
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/lib/workpackage_4/robot_control
+-- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_4/lib/workpackage_4/robot_control" to ""
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/ament_index/resource_index/package_run_dependencies/workpackage_4
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/ament_index/resource_index/parent_prefix_path/workpackage_4
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/environment/ament_prefix_path.sh
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/environment/ament_prefix_path.dsv
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/environment/path.sh
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/environment/path.dsv
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/local_setup.bash
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/local_setup.sh
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/local_setup.zsh
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/local_setup.dsv
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/package.dsv
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/ament_index/resource_index/packages/workpackage_4
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/cmake/workpackage_4Config.cmake
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/cmake/workpackage_4Config-version.cmake
+-- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/package.xml

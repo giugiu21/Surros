@@ -1,0 +1,97 @@
+[0.008s] Invoking command in '/home/parallels/ros2_ws/build/workpackage_2': AMENT_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib /usr/bin/cmake /home/parallels/ros2_ws/src/wp2 -DCMAKE_INSTALL_PREFIX=/home/parallels/ros2_ws/install/workpackage_2
+[0.063s] -- The C compiler identification is GNU 11.4.0
+[0.101s] -- The CXX compiler identification is GNU 11.4.0
+[0.106s] -- Detecting C compiler ABI info
+[0.154s] -- Detecting C compiler ABI info - done
+[0.159s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.160s] -- Detecting C compile features
+[0.160s] -- Detecting C compile features - done
+[0.162s] -- Detecting CXX compiler ABI info
+[0.217s] -- Detecting CXX compiler ABI info - done
+[0.222s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.222s] -- Detecting CXX compile features
+[0.223s] -- Detecting CXX compile features - done
+[0.225s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.314s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.370s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.403s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.407s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.413s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.422s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.434s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.467s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.469s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.535s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.555s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.586s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.592s] -- Looking for pthread.h
+[0.644s] -- Looking for pthread.h - found
+[0.644s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.718s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.719s] -- Found Threads: TRUE  
+[0.767s] -- Found surros_lib: 0.0.0 (/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/cmake)
+[0.768s] -- Found surros_msgs: 0.0.0 (/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/cmake)
+[0.779s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.812s] -- Found tf2: 0.25.19 (/opt/ros/humble/share/tf2/cmake)
+[0.820s] -- Found tf2_ros: 0.25.19 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.896s] -- Found tf2_eigen: 0.25.19 (/opt/ros/humble/share/tf2_eigen/cmake)
+[0.902s] -- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.920s] -- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)
+[0.953s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[0.963s] -- Found interactive_markers: 2.3.2 (/opt/ros/humble/share/interactive_markers/cmake)
+[0.968s] -- Found controller_manager_msgs: 2.53.1 (/opt/ros/humble/share/controller_manager_msgs/cmake)
+[0.989s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.056s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.056s] -- Configured cppcheck include dirs: /home/parallels/ros2_ws/src/wp2/../2025-pa-tekempel-gravemeier/surros_lib/include;/home/parallels/ros2_ws/src/wp2/../2025-pa-tekempel-gravemeier/surros_msgs/include
+[1.056s] -- Configured cppcheck exclude dirs and/or files: 
+[1.057s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.057s] -- Added test 'lint_cmake' to check CMake code style
+[1.058s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.058s] -- Added test 'uncrustify' to check C / C++ code style
+[1.058s] -- Configured uncrustify additional arguments: 
+[1.059s] -- Added test 'xmllint' to check XML markup files
+[1.059s] -- Configuring done
+[1.080s] -- Generating done
+[1.087s] -- Build files have been written to: /home/parallels/ros2_ws/build/workpackage_2
+[1.093s] Invoked command in '/home/parallels/ros2_ws/build/workpackage_2' returned '0': AMENT_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib /usr/bin/cmake /home/parallels/ros2_ws/src/wp2 -DCMAKE_INSTALL_PREFIX=/home/parallels/ros2_ws/install/workpackage_2
+[1.094s] Invoking command in '/home/parallels/ros2_ws/build/workpackage_2': AMENT_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_2 -- -j2 -l2
+[1.145s] [ 16%] [32mBuilding CXX object CMakeFiles/exercise1.dir/src/exercise1.cpp.o[0m
+[1.153s] [ 33%] [32mBuilding CXX object CMakeFiles/exercise2.dir/src/exercise2.cpp.o[0m
+[34.687s] [ 50%] [32m[1mLinking CXX executable exercise1[0m
+[35.160s] [ 50%] Built target exercise1
+[36.663s] [ 66%] [32m[1mLinking CXX executable exercise2[0m
+[37.021s] [ 66%] Built target exercise2
+[37.045s] [ 83%] [32mBuilding CXX object CMakeFiles/exercise3.dir/src/exercise3.cpp.o[0m
+[41.942s] [100%] [32m[1mLinking CXX executable exercise3[0m
+[42.208s] [100%] Built target exercise3
+[42.231s] Invoked command in '/home/parallels/ros2_ws/build/workpackage_2' returned '0': AMENT_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_2 -- -j2 -l2
+[42.235s] Invoking command in '/home/parallels/ros2_ws/build/workpackage_2': AMENT_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_2
+[42.240s] -- Install configuration: ""
+[42.240s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/launch
+[42.241s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/launch/launch_robot_control.launch.py
+[42.241s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/launch/launch_exercise2.launch.py
+[42.241s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/launch/launch_exercise3.launch.py
+[42.241s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/launch/.gitkeep
+[42.241s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/lib/workpackage_2
+[42.241s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/lib/workpackage_2/exercise1
+[42.242s] -- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_2/lib/workpackage_2/exercise1" to ""
+[42.242s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/lib/workpackage_2/exercise2
+[42.243s] -- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_2/lib/workpackage_2/exercise2" to ""
+[42.243s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/lib/workpackage_2/exercise3
+[42.243s] -- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_2/lib/workpackage_2/exercise3" to ""
+[42.243s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/ament_index/resource_index/package_run_dependencies/workpackage_2
+[42.244s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/ament_index/resource_index/parent_prefix_path/workpackage_2
+[42.244s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/environment/ament_prefix_path.sh
+[42.244s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/environment/ament_prefix_path.dsv
+[42.244s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/environment/path.sh
+[42.244s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/environment/path.dsv
+[42.244s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/local_setup.bash
+[42.244s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/local_setup.sh
+[42.245s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/local_setup.zsh
+[42.245s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/local_setup.dsv
+[42.245s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/package.dsv
+[42.245s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/ament_index/resource_index/packages/workpackage_2
+[42.245s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/cmake/workpackage_2Config.cmake
+[42.245s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/cmake/workpackage_2Config-version.cmake
+[42.245s] -- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/package.xml
+[42.247s] Invoked command in '/home/parallels/ros2_ws/build/workpackage_2' returned '0': AMENT_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_2

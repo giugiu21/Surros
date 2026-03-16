@@ -1,0 +1,6 @@
+msg/SurrosDiagnostic.idl
+msg/SurrosDiagnostic.msg
+srv/Relax.idl
+srv/Relax.srv
+srv/Relax_Request.msg
+srv/Relax_Response.msg

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "surros_msgs__py",
+		"source" : "/home/parallels/ros2_ws/build/surros_msgs/surros_msgs__py"
+	}
+}

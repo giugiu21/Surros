@@ -1,0 +1,108 @@
+[0.012s] Invoking command in '/home/parallels/ros2_ws/build/surros_lib': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble /usr/bin/cmake /home/parallels/ros2_ws/src/rst_surros_packages/surros_lib -DCMAKE_INSTALL_PREFIX=/home/parallels/ros2_ws/install/surros_lib
+[0.057s] -- The C compiler identification is GNU 11.4.0
+[0.093s] -- The CXX compiler identification is GNU 11.4.0
+[0.098s] -- Detecting C compiler ABI info
+[0.151s] -- Detecting C compiler ABI info - done
+[0.156s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.156s] -- Detecting C compile features
+[0.156s] -- Detecting C compile features - done
+[0.158s] -- Detecting CXX compiler ABI info
+[0.211s] -- Detecting CXX compiler ABI info - done
+[0.216s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.217s] -- Detecting CXX compile features
+[0.217s] -- Detecting CXX compile features - done
+[0.219s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.312s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.366s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.395s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.398s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.404s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.412s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.424s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.459s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.461s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.517s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.540s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.570s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.575s] -- Looking for pthread.h
+[0.632s] -- Looking for pthread.h - found
+[0.633s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.685s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.686s] -- Found Threads: TRUE  
+[0.722s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.755s] -- Found trajectory_msgs: 4.9.1 (/opt/ros/humble/share/trajectory_msgs/cmake)
+[0.770s] -- Found rclcpp_action: 16.0.18 (/opt/ros/humble/share/rclcpp_action/cmake)
+[0.797s] -- Found controller_manager_msgs: 2.53.1 (/opt/ros/humble/share/controller_manager_msgs/cmake)
+[0.815s] -- Found surros_msgs: 0.0.0 (/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/cmake)
+[0.825s] -- Found tf2: 0.25.19 (/opt/ros/humble/share/tf2/cmake)
+[0.834s] -- Found tf2_ros: 0.25.19 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.883s] -- Found tf2_eigen: 0.25.19 (/opt/ros/humble/share/tf2_eigen/cmake)
+[0.886s] -- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.903s] -- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)
+[0.923s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[0.932s] -- Found interactive_markers: 2.3.2 (/opt/ros/humble/share/interactive_markers/cmake)
+[0.939s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.993s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.994s] -- Configured cppcheck include dirs: /home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/include
+[0.994s] -- Configured cppcheck exclude dirs and/or files: 
+[0.995s] -- Added test 'lint_cmake' to check CMake code style
+[0.996s] -- Added test 'uncrustify' to check C / C++ code style
+[0.997s] -- Configured uncrustify additional arguments: 
+[0.997s] -- Added test 'xmllint' to check XML markup files
+[0.998s] -- Configuring done
+[1.012s] -- Generating done
+[1.017s] -- Build files have been written to: /home/parallels/ros2_ws/build/surros_lib
+[1.024s] Invoked command in '/home/parallels/ros2_ws/build/surros_lib' returned '0': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble /usr/bin/cmake /home/parallels/ros2_ws/src/rst_surros_packages/surros_lib -DCMAKE_INSTALL_PREFIX=/home/parallels/ros2_ws/install/surros_lib
+[1.024s] Invoking command in '/home/parallels/ros2_ws/build/surros_lib': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/surros_lib -- -j2 -l2
+[1.071s] [ 20%] [32mBuilding CXX object CMakeFiles/surros_lib.dir/src/kinematics.cpp.o[0m
+[1.077s] [ 40%] [32mBuilding CXX object CMakeFiles/surros_lib.dir/src/surros_interface.cpp.o[0m
+[6.164s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/kinematics.cpp:[m[K In member function ‘[01m[Kvoid robot::KinematicModel::computeJacobian(const Eigen::Ref<const Eigen::Matrix<double, 5, 1> >&, robot::RobotJacobian&, std::shared_ptr<tf2_ros::Buffer>) const[m[K’:
+[6.167s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/kinematics.cpp:94:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kjoint_values[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.171s]    94 | Model::computeJacobian([01;35m[Kconst Eigen::Ref<const JointVector>& joint_values[m[K, RobotJacobian& jacobian, std::shared_ptr<tf2_ros::Buffer> _tf_buffer) const
+[6.171s]       |                        [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+[6.171s] 
+[6.886s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/surros_interface.cpp:[m[K In member function ‘[01m[Kvoid robot::SurrosControl::setJoints(const Eigen::Ref<const Eigen::Matrix<double, 5, 1> >&, const Eigen::Ref<const Eigen::Matrix<double, 5, 1> >&, bool, bool)[m[K’:
+[6.886s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/surros_interface.cpp:304:125:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krelative[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.886s]   304 | void SurrosControl::setJoints(const Eigen::Ref<const JointVector>& values, const Eigen::Ref<const JointVector>& speed, [01;35m[Kbool relative[m[K, bool blocking)
+[6.887s]       |                                                                                                                        [01;35m[K~~~~~^~~~~~~~[m[K
+[7.291s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[7.291s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[7.291s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[7.291s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[7.291s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[7.291s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[7.291s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[7.291s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[7.291s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[7.291s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[7.291s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[7.291s]                  from [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/include/surros_lib/surros_interface.h:95[m[K,
+[7.291s]                  from [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/surros_interface.cpp:5[m[K:
+[7.291s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/surros_interface.cpp:[m[K In member function ‘[01m[Kvoid robot::SurrosControl::printTrajectory(const JointTrajectory&)[m[K’:
+[7.291s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/surros_interface.cpp:713:38:[m[K [01;35m[Kwarning: [m[Kzero-length gnu_printf format string [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-zero-length-Wformat-zero-length]8;;[m[K]
+[7.291s]   713 |     RCLCPP_INFO(node_->get_logger(), [01;35m[K""[m[K);  // add blank line
+[7.291s]       |                                      [01;35m[K^~[m[K
+[7.291s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/surros_interface.cpp:734:38:[m[K [01;35m[Kwarning: [m[Kzero-length gnu_printf format string [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-zero-length-Wformat-zero-length]8;;[m[K]
+[7.291s]   734 |     RCLCPP_INFO(node_->get_logger(), [01;35m[K""[m[K);  // add blank line
+[7.291s]       |                                      [01;35m[K^~[m[K
+[7.291s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/surros_interface.cpp:750:38:[m[K [01;35m[Kwarning: [m[Kzero-length gnu_printf format string [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-zero-length-Wformat-zero-length]8;;[m[K]
+[7.291s]   750 |     RCLCPP_INFO(node_->get_logger(), [01;35m[K""[m[K);  // add blank line
+[7.291s]       |                                      [01;35m[K^~[m[K
+[34.228s] [ 60%] [32m[1mLinking CXX shared library libsurros_lib.so[0m
+[35.188s] [ 60%] Built target surros_lib
+[35.213s] [ 80%] [32mBuilding CXX object CMakeFiles/robot_node.dir/src/main.cpp.o[0m
+[38.541s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/main.cpp:[m[K In function ‘[01m[Kvoid task_2_1(std::shared_ptr<robot::SurrosControl>&)[m[K’:
+[38.541s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/main.cpp:46:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kpsi1[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[38.541s]    46 |     double [01;35m[Kpsi1[m[K = M_PI_2;
+[38.541s]       |            [01;35m[K^~~~[m[K
+[38.541s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/main.cpp:47:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kpsi2[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[38.541s]    47 |     double [01;35m[Kpsi2[m[K = -M_PI_2;
+[38.541s]       |            [01;35m[K^~~~[m[K
+[38.541s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/main.cpp:51:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kphi1[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[38.541s]    51 |     double [01;35m[Kphi1[m[K = 0.0;
+[38.541s]       |            [01;35m[K^~~~[m[K
+[38.541s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/main.cpp:52:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kphi2[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[38.541s]    52 |     double [01;35m[Kphi2[m[K = 0.0;
+[38.541s]       |            [01;35m[K^~~~[m[K
+[52.492s] [100%] [32m[1mLinking CXX executable robot_node[0m
+[52.977s] [100%] Built target robot_node

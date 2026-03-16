@@ -1,0 +1,6 @@
+Invoking command in '/home/parallels/ros2_ws/build/surros_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/parallels/ros2_ws/src/rst_surros_packages/surros_launch -DCMAKE_INSTALL_PREFIX=/home/parallels/ros2_ws/install/surros_launch
+Invoked command in '/home/parallels/ros2_ws/build/surros_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/parallels/ros2_ws/src/rst_surros_packages/surros_launch -DCMAKE_INSTALL_PREFIX=/home/parallels/ros2_ws/install/surros_launch
+Invoking command in '/home/parallels/ros2_ws/build/surros_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/surros_launch -- -j2 -l2
+Invoked command in '/home/parallels/ros2_ws/build/surros_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/surros_launch -- -j2 -l2
+Invoking command in '/home/parallels/ros2_ws/build/surros_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/surros_launch
+Invoked command in '/home/parallels/ros2_ws/build/surros_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/surros_launch

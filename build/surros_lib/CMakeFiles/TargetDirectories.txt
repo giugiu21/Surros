@@ -1,0 +1,11 @@
+/home/parallels/ros2_ws/build/surros_lib/CMakeFiles/uninstall.dir
+/home/parallels/ros2_ws/build/surros_lib/CMakeFiles/surros_lib_uninstall.dir
+/home/parallels/ros2_ws/build/surros_lib/CMakeFiles/surros_lib.dir
+/home/parallels/ros2_ws/build/surros_lib/CMakeFiles/robot_node.dir
+/home/parallels/ros2_ws/build/surros_lib/CMakeFiles/test.dir
+/home/parallels/ros2_ws/build/surros_lib/CMakeFiles/edit_cache.dir
+/home/parallels/ros2_ws/build/surros_lib/CMakeFiles/rebuild_cache.dir
+/home/parallels/ros2_ws/build/surros_lib/CMakeFiles/list_install_components.dir
+/home/parallels/ros2_ws/build/surros_lib/CMakeFiles/install.dir
+/home/parallels/ros2_ws/build/surros_lib/CMakeFiles/install/local.dir
+/home/parallels/ros2_ws/build/surros_lib/CMakeFiles/install/strip.dir

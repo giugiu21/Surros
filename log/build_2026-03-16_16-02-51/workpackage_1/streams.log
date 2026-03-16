@@ -1,0 +1,27 @@
+[0.005s] Invoking command in '/home/parallels/ros2_ws/build/workpackage_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_1 -- -j2 -l2
+[0.072s] [ 50%] Built target frames_tf
+[0.100s] [100%] Built target frames_eigen
+[0.111s] Invoked command in '/home/parallels/ros2_ws/build/workpackage_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_1 -- -j2 -l2
+[0.113s] Invoking command in '/home/parallels/ros2_ws/build/workpackage_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_1
+[0.120s] -- Install configuration: ""
+[0.122s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/lib/workpackage_1/frames_tf
+[0.122s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/lib/workpackage_1/frames_eigen
+[0.122s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/launch
+[0.123s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/launch/frames_tf.launch.py
+[0.123s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/launch/frames_eigen.launch.py
+[0.123s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/ament_index/resource_index/package_run_dependencies/workpackage_1
+[0.123s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/ament_index/resource_index/parent_prefix_path/workpackage_1
+[0.123s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/environment/ament_prefix_path.sh
+[0.123s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/environment/ament_prefix_path.dsv
+[0.123s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/environment/path.sh
+[0.123s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/environment/path.dsv
+[0.123s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/local_setup.bash
+[0.123s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/local_setup.sh
+[0.123s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/local_setup.zsh
+[0.124s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/local_setup.dsv
+[0.124s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/package.dsv
+[0.124s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/ament_index/resource_index/packages/workpackage_1
+[0.124s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/cmake/workpackage_1Config.cmake
+[0.124s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/cmake/workpackage_1Config-version.cmake
+[0.124s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/package.xml
+[0.129s] Invoked command in '/home/parallels/ros2_ws/build/workpackage_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_1

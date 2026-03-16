@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from surros_msgs/srv/Relax.srv
+// generated code does not contain a copyright notice
+
+
+module surros_msgs {
+  module srv {
+    struct Relax_Request {
+      boolean relaxed;
+    };
+    struct Relax_Response {
+      boolean success;
+    };
+  };
+};

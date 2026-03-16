@@ -1,0 +1,4 @@
+source;share/surros_description/local_setup.bash
+source;share/surros_description/local_setup.dsv
+source;share/surros_description/local_setup.sh
+source;share/surros_description/local_setup.zsh

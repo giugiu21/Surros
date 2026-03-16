@@ -1,0 +1,41 @@
+[0.008s] Invoking command in '/home/parallels/ros2_ws/build/workpackage_3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_3 -- -j2 -l2
+[0.063s] [ 16%] [32mBuilding CXX object CMakeFiles/robot_control.dir/src/robot_control.cpp.o[0m
+[18.190s] [ 33%] [32m[1mLinking CXX executable robot_control[0m
+[18.622s] [ 33%] Built target robot_control
+[18.639s] [ 50%] [32mBuilding CXX object CMakeFiles/p2p.dir/src/p2p.cpp.o[0m
+[25.550s] [ 66%] [32m[1mLinking CXX executable p2p[0m
+[26.073s] [ 66%] Built target p2p
+[26.093s] [ 83%] [32mBuilding CXX object CMakeFiles/house.dir/src/house.cpp.o[0m
+[33.800s] [100%] [32m[1mLinking CXX executable house[0m
+[34.359s] [100%] Built target house
+[34.395s] Invoked command in '/home/parallels/ros2_ws/build/workpackage_3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_3 -- -j2 -l2
+[34.403s] Invoking command in '/home/parallels/ros2_ws/build/workpackage_3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_3
+[34.411s] -- Install configuration: ""
+[34.412s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch
+[34.412s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch/launch_p2p.launch.py
+[34.413s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch/launch_robot_control.launch.py
+[34.413s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch/.gitkeep
+[34.413s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch/launch_house.launch.py
+[34.413s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3
+[34.414s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/robot_control
+[34.417s] -- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/robot_control" to ""
+[34.417s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/p2p
+[34.420s] -- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/p2p" to ""
+[34.420s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/house
+[34.422s] -- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/house" to ""
+[34.423s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/ament_index/resource_index/package_run_dependencies/workpackage_3
+[34.423s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/ament_index/resource_index/parent_prefix_path/workpackage_3
+[34.424s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/ament_prefix_path.sh
+[34.425s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/ament_prefix_path.dsv
+[34.425s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/path.sh
+[34.425s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/path.dsv
+[34.425s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.bash
+[34.425s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.sh
+[34.425s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.zsh
+[34.425s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.dsv
+[34.425s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.dsv
+[34.426s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/ament_index/resource_index/packages/workpackage_3
+[34.426s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/cmake/workpackage_3Config.cmake
+[34.426s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/cmake/workpackage_3Config-version.cmake
+[34.426s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.xml
+[34.429s] Invoked command in '/home/parallels/ros2_ws/build/workpackage_3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_3

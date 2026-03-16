@@ -1,0 +1,1075 @@
+[0.173s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.173s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffffb1972200>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffb1971d20>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffb1971d20>>, mixin_verb=('build',))
+[0.326s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.326s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.326s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.326s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.326s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.326s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.326s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/parallels/ros2_ws'
+[0.326s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.327s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.335s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages) by extensions ['ignore', 'ignore_ament_install']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages) by extension 'ignore'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages) by extension 'ignore_ament_install'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages) by extensions ['colcon_pkg']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages) by extension 'colcon_pkg'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages) by extensions ['colcon_meta']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages) by extension 'colcon_meta'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages) by extensions ['ros']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages) by extension 'ros'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages) by extensions ['cmake', 'python']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages) by extension 'cmake'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages) by extension 'python'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages) by extensions ['python_setup_py']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages) by extension 'python_setup_py'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface) by extension 'ignore'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface) by extension 'ignore_ament_install'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface) by extensions ['colcon_pkg']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface) by extension 'colcon_pkg'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface) by extensions ['colcon_meta']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface) by extension 'colcon_meta'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface) by extensions ['ros']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface) by extension 'ros'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface) by extensions ['cmake', 'python']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface) by extension 'cmake'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface) by extension 'python'
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface) by extensions ['python_setup_py']
+[0.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface) by extension 'python_setup_py'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench) by extensions ['ignore', 'ignore_ament_install']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench) by extension 'ignore'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench) by extension 'ignore_ament_install'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench) by extensions ['colcon_pkg']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench) by extension 'colcon_pkg'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench) by extensions ['colcon_meta']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench) by extension 'colcon_meta'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench) by extensions ['ros']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench) by extension 'ros'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench) by extensions ['cmake', 'python']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench) by extension 'cmake'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench) by extension 'python'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench) by extensions ['python_setup_py']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench) by extension 'python_setup_py'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench) by extensions ['ignore', 'ignore_ament_install']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench) by extension 'ignore'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench) by extension 'ignore_ament_install'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench) by extensions ['colcon_pkg']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench) by extension 'colcon_pkg'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench) by extensions ['colcon_meta']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench) by extension 'colcon_meta'
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench) by extensions ['ros']
+[0.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench) by extension 'ros'
+[0.339s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench' with type 'ros.ament_cmake' and name 'dynamixel_workbench'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench_toolbox) by extensions ['ignore', 'ignore_ament_install']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench_toolbox) by extension 'ignore'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench_toolbox) by extension 'ignore_ament_install'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench_toolbox) by extensions ['colcon_pkg']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench_toolbox) by extension 'colcon_pkg'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench_toolbox) by extensions ['colcon_meta']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench_toolbox) by extension 'colcon_meta'
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench_toolbox) by extensions ['ros']
+[0.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench_toolbox) by extension 'ros'
+[0.340s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench_toolbox' with type 'ros.ament_cmake' and name 'dynamixel_workbench_toolbox'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs) by extension 'ignore'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs) by extension 'ignore_ament_install'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs) by extensions ['colcon_pkg']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs) by extension 'colcon_pkg'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs) by extensions ['colcon_meta']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs) by extension 'colcon_meta'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs) by extensions ['ros']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs) by extension 'ros'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs) by extensions ['cmake', 'python']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs) by extension 'cmake'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs) by extension 'python'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs) by extensions ['python_setup_py']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs) by extension 'python_setup_py'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs) by extension 'ignore'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs) by extension 'ignore_ament_install'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs) by extensions ['colcon_pkg']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs) by extension 'colcon_pkg'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs) by extensions ['colcon_meta']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs) by extension 'colcon_meta'
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs) by extensions ['ros']
+[0.340s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs) by extension 'ros'
+[0.341s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs' with type 'ros.ament_cmake' and name 'dynamixel_workbench_msgs'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface) by extension 'ignore'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface) by extension 'ignore_ament_install'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface) by extensions ['colcon_pkg']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface) by extension 'colcon_pkg'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface) by extensions ['colcon_meta']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface) by extension 'colcon_meta'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface) by extensions ['ros']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface) by extension 'ros'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface) by extensions ['cmake', 'python']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface) by extension 'cmake'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface) by extension 'python'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface) by extensions ['python_setup_py']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface) by extension 'python_setup_py'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware) by extensions ['ignore', 'ignore_ament_install']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware) by extension 'ignore'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware) by extension 'ignore_ament_install'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware) by extensions ['colcon_pkg']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware) by extension 'colcon_pkg'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware) by extensions ['colcon_meta']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware) by extension 'colcon_meta'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware) by extensions ['ros']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware) by extension 'ros'
+[0.342s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware' with type 'ros.ament_cmake' and name 'dynamixel_hardware'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/open_manipulator_x_description) by extensions ['ignore', 'ignore_ament_install']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/open_manipulator_x_description) by extension 'ignore'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/open_manipulator_x_description) by extension 'ignore_ament_install'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/open_manipulator_x_description) by extensions ['colcon_pkg']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/open_manipulator_x_description) by extension 'colcon_pkg'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/open_manipulator_x_description) by extensions ['colcon_meta']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/open_manipulator_x_description) by extension 'colcon_meta'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/open_manipulator_x_description) by extensions ['ros']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/robot_harware_interface/hardware_interface/open_manipulator_x_description) by extension 'ros'
+[0.343s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rst_surros_packages/robot_harware_interface/hardware_interface/open_manipulator_x_description' with type 'ros.ament_cmake' and name 'open_manipulator_x_description'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_config) by extensions ['ignore', 'ignore_ament_install']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_config) by extension 'ignore'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_config) by extension 'ignore_ament_install'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_config) by extensions ['colcon_pkg']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_config) by extension 'colcon_pkg'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_config) by extensions ['colcon_meta']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_config) by extension 'colcon_meta'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_config) by extensions ['ros']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_config) by extension 'ros'
+[0.344s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rst_surros_packages/surros_config' with type 'ros.ament_cmake' and name 'surros_config'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_description) by extensions ['ignore', 'ignore_ament_install']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_description) by extension 'ignore'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_description) by extension 'ignore_ament_install'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_description) by extensions ['colcon_pkg']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_description) by extension 'colcon_pkg'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_description) by extensions ['colcon_meta']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_description) by extension 'colcon_meta'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_description) by extensions ['ros']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_description) by extension 'ros'
+[0.345s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rst_surros_packages/surros_description' with type 'ros.ament_cmake' and name 'surros_description'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_launch) by extensions ['ignore', 'ignore_ament_install']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_launch) by extension 'ignore'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_launch) by extension 'ignore_ament_install'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_launch) by extensions ['colcon_pkg']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_launch) by extension 'colcon_pkg'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_launch) by extensions ['colcon_meta']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_launch) by extension 'colcon_meta'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_launch) by extensions ['ros']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_launch) by extension 'ros'
+[0.345s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rst_surros_packages/surros_launch' with type 'ros.ament_cmake' and name 'surros_launch'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_lib) by extensions ['ignore', 'ignore_ament_install']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_lib) by extension 'ignore'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_lib) by extension 'ignore_ament_install'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_lib) by extensions ['colcon_pkg']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_lib) by extension 'colcon_pkg'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_lib) by extensions ['colcon_meta']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_lib) by extension 'colcon_meta'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_lib) by extensions ['ros']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_lib) by extension 'ros'
+[0.346s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rst_surros_packages/surros_lib' with type 'ros.ament_cmake' and name 'surros_lib'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_msgs) by extension 'ignore'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_msgs) by extension 'ignore_ament_install'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_msgs) by extensions ['colcon_pkg']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_msgs) by extension 'colcon_pkg'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_msgs) by extensions ['colcon_meta']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_msgs) by extension 'colcon_meta'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_msgs) by extensions ['ros']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rst_surros_packages/surros_msgs) by extension 'ros'
+[0.347s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rst_surros_packages/surros_msgs' with type 'ros.ament_cmake' and name 'surros_msgs'
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp1) by extensions ['ignore', 'ignore_ament_install']
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp1) by extension 'ignore'
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp1) by extension 'ignore_ament_install'
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp1) by extensions ['colcon_pkg']
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp1) by extension 'colcon_pkg'
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp1) by extensions ['colcon_meta']
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp1) by extension 'colcon_meta'
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp1) by extensions ['ros']
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp1) by extension 'ros'
+[0.347s] DEBUG:colcon.colcon_core.package_identification:Package 'src/wp1' with type 'ros.ament_cmake' and name 'workpackage_1'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp2) by extensions ['ignore', 'ignore_ament_install']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp2) by extension 'ignore'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp2) by extension 'ignore_ament_install'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp2) by extensions ['colcon_pkg']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp2) by extension 'colcon_pkg'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp2) by extensions ['colcon_meta']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp2) by extension 'colcon_meta'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp2) by extensions ['ros']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp2) by extension 'ros'
+[0.348s] DEBUG:colcon.colcon_core.package_identification:Package 'src/wp2' with type 'ros.ament_cmake' and name 'workpackage_2'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp3) by extensions ['ignore', 'ignore_ament_install']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp3) by extension 'ignore'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp3) by extension 'ignore_ament_install'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp3) by extensions ['colcon_pkg']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp3) by extension 'colcon_pkg'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp3) by extensions ['colcon_meta']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp3) by extension 'colcon_meta'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp3) by extensions ['ros']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp3) by extension 'ros'
+[0.349s] DEBUG:colcon.colcon_core.package_identification:Package 'src/wp3' with type 'ros.ament_cmake' and name 'workpackage_3'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp4) by extensions ['ignore', 'ignore_ament_install']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp4) by extension 'ignore'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp4) by extension 'ignore_ament_install'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp4) by extensions ['colcon_pkg']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp4) by extension 'colcon_pkg'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp4) by extensions ['colcon_meta']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp4) by extension 'colcon_meta'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp4) by extensions ['ros']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src/wp4) by extension 'ros'
+[0.350s] DEBUG:colcon.colcon_core.package_identification:Package 'src/wp4' with type 'ros.ament_cmake' and name 'workpackage_4'
+[0.350s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.350s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.350s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.350s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.350s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.378s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 14 installed packages in /home/parallels/ros2_ws/install
+[0.378s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 318 installed packages in /opt/ros/humble
+[0.379s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.409s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_msgs' build argument 'cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_msgs' build argument 'cmake_target' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.410s] DEBUG:colcon.colcon_core.verb:Building package 'dynamixel_workbench_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/parallels/ros2_ws/build/dynamixel_workbench_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs', 'merge_install': False, 'path': '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_toolbox' build argument 'cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_toolbox' build argument 'cmake_target' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_toolbox' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_toolbox' build argument 'cmake_clean_cache' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_toolbox' build argument 'cmake_clean_first' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_toolbox' build argument 'cmake_force_configure' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_toolbox' build argument 'ament_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_toolbox' build argument 'catkin_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench_toolbox' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.410s] DEBUG:colcon.colcon_core.verb:Building package 'dynamixel_workbench_toolbox' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/parallels/ros2_ws/build/dynamixel_workbench_toolbox', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox', 'merge_install': False, 'path': '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench_toolbox', 'symlink_install': False, 'test_result_base': None}
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_config' build argument 'cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_config' build argument 'cmake_target' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.410s] DEBUG:colcon.colcon_core.verb:Building package 'surros_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/parallels/ros2_ws/build/surros_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/parallels/ros2_ws/install/surros_config', 'merge_install': False, 'path': '/home/parallels/ros2_ws/src/rst_surros_packages/surros_config', 'symlink_install': False, 'test_result_base': None}
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_description' build argument 'cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_description' build argument 'cmake_target' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.410s] Level 5:colcon.colcon_core.verb:set package 'surros_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.410s] DEBUG:colcon.colcon_core.verb:Building package 'surros_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/parallels/ros2_ws/build/surros_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/parallels/ros2_ws/install/surros_description', 'merge_install': False, 'path': '/home/parallels/ros2_ws/src/rst_surros_packages/surros_description', 'symlink_install': False, 'test_result_base': None}
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_launch' build argument 'cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_launch' build argument 'cmake_target' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_launch' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_launch' build argument 'cmake_clean_cache' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_launch' build argument 'cmake_clean_first' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_launch' build argument 'cmake_force_configure' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_launch' build argument 'ament_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_launch' build argument 'catkin_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_launch' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.411s] DEBUG:colcon.colcon_core.verb:Building package 'surros_launch' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/parallels/ros2_ws/build/surros_launch', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/parallels/ros2_ws/install/surros_launch', 'merge_install': False, 'path': '/home/parallels/ros2_ws/src/rst_surros_packages/surros_launch', 'symlink_install': False, 'test_result_base': None}
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_msgs' build argument 'cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_msgs' build argument 'cmake_target' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'surros_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.411s] DEBUG:colcon.colcon_core.verb:Building package 'surros_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/parallels/ros2_ws/build/surros_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/parallels/ros2_ws/install/surros_msgs', 'merge_install': False, 'path': '/home/parallels/ros2_ws/src/rst_surros_packages/surros_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_1' build argument 'cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_1' build argument 'cmake_target' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_1' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_1' build argument 'cmake_clean_cache' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_1' build argument 'cmake_clean_first' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_1' build argument 'cmake_force_configure' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_1' build argument 'ament_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_1' build argument 'catkin_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_1' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.411s] DEBUG:colcon.colcon_core.verb:Building package 'workpackage_1' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/parallels/ros2_ws/build/workpackage_1', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/parallels/ros2_ws/install/workpackage_1', 'merge_install': False, 'path': '/home/parallels/ros2_ws/src/wp1', 'symlink_install': False, 'test_result_base': None}
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_3' build argument 'cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_3' build argument 'cmake_target' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_3' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_3' build argument 'cmake_clean_cache' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_3' build argument 'cmake_clean_first' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_3' build argument 'cmake_force_configure' from command line to 'False'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_3' build argument 'ament_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_3' build argument 'catkin_cmake_args' from command line to 'None'
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_3' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.411s] DEBUG:colcon.colcon_core.verb:Building package 'workpackage_3' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/parallels/ros2_ws/build/workpackage_3', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/parallels/ros2_ws/install/workpackage_3', 'merge_install': False, 'path': '/home/parallels/ros2_ws/src/wp3', 'symlink_install': False, 'test_result_base': None}
+[0.411s] Level 5:colcon.colcon_core.verb:set package 'workpackage_4' build argument 'cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'workpackage_4' build argument 'cmake_target' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'workpackage_4' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'workpackage_4' build argument 'cmake_clean_cache' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'workpackage_4' build argument 'cmake_clean_first' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'workpackage_4' build argument 'cmake_force_configure' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'workpackage_4' build argument 'ament_cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'workpackage_4' build argument 'catkin_cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'workpackage_4' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.412s] DEBUG:colcon.colcon_core.verb:Building package 'workpackage_4' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/parallels/ros2_ws/build/workpackage_4', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/parallels/ros2_ws/install/workpackage_4', 'merge_install': False, 'path': '/home/parallels/ros2_ws/src/wp4', 'symlink_install': False, 'test_result_base': None}
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware' build argument 'cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware' build argument 'cmake_target' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware' build argument 'cmake_clean_cache' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware' build argument 'cmake_clean_first' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware' build argument 'cmake_force_configure' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware' build argument 'ament_cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware' build argument 'catkin_cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.412s] DEBUG:colcon.colcon_core.verb:Building package 'dynamixel_hardware' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/parallels/ros2_ws/build/dynamixel_hardware', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/parallels/ros2_ws/install/dynamixel_hardware', 'merge_install': False, 'path': '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware', 'symlink_install': False, 'test_result_base': None}
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench' build argument 'cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench' build argument 'cmake_target' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench' build argument 'cmake_clean_cache' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench' build argument 'cmake_clean_first' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench' build argument 'cmake_force_configure' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench' build argument 'ament_cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench' build argument 'catkin_cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_workbench' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.412s] DEBUG:colcon.colcon_core.verb:Building package 'dynamixel_workbench' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/parallels/ros2_ws/build/dynamixel_workbench', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/parallels/ros2_ws/install/dynamixel_workbench', 'merge_install': False, 'path': '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench', 'symlink_install': False, 'test_result_base': None}
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'surros_lib' build argument 'cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'surros_lib' build argument 'cmake_target' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'surros_lib' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'surros_lib' build argument 'cmake_clean_cache' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'surros_lib' build argument 'cmake_clean_first' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'surros_lib' build argument 'cmake_force_configure' from command line to 'False'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'surros_lib' build argument 'ament_cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'surros_lib' build argument 'catkin_cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'surros_lib' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.412s] DEBUG:colcon.colcon_core.verb:Building package 'surros_lib' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/parallels/ros2_ws/build/surros_lib', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/parallels/ros2_ws/install/surros_lib', 'merge_install': False, 'path': '/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib', 'symlink_install': False, 'test_result_base': None}
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'cmake_args' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'cmake_target' from command line to 'None'
+[0.412s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.413s] DEBUG:colcon.colcon_core.verb:Building package 'open_manipulator_x_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/parallels/ros2_ws/build/open_manipulator_x_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/parallels/ros2_ws/install/open_manipulator_x_description', 'merge_install': False, 'path': '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/hardware_interface/open_manipulator_x_description', 'symlink_install': False, 'test_result_base': None}
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'workpackage_2' build argument 'cmake_args' from command line to 'None'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'workpackage_2' build argument 'cmake_target' from command line to 'None'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'workpackage_2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'workpackage_2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'workpackage_2' build argument 'cmake_clean_first' from command line to 'False'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'workpackage_2' build argument 'cmake_force_configure' from command line to 'False'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'workpackage_2' build argument 'ament_cmake_args' from command line to 'None'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'workpackage_2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'workpackage_2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.413s] DEBUG:colcon.colcon_core.verb:Building package 'workpackage_2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/parallels/ros2_ws/build/workpackage_2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/parallels/ros2_ws/install/workpackage_2', 'merge_install': False, 'path': '/home/parallels/ros2_ws/src/wp2', 'symlink_install': False, 'test_result_base': None}
+[0.413s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.413s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.414s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench_toolbox' with build type 'ament_cmake'
+[0.414s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench_toolbox'
+[0.417s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.418s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.418s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.420s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/parallels/ros2_ws/src/rst_surros_packages/surros_msgs' with build type 'ament_cmake'
+[0.420s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/parallels/ros2_ws/src/rst_surros_packages/surros_msgs'
+[0.420s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.420s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.424s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/dynamixel_workbench_toolbox': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/dynamixel_workbench_toolbox -- -j2 -l2
+[0.428s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/surros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/surros_msgs -- -j2 -l2
+[0.519s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/dynamixel_workbench_toolbox' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/dynamixel_workbench_toolbox -- -j2 -l2
+[0.527s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/dynamixel_workbench_toolbox': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/dynamixel_workbench_toolbox
+[0.541s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamixel_workbench_toolbox)
+[0.541s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/dynamixel_workbench_toolbox' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/dynamixel_workbench_toolbox
+[0.545s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox' for CMake module files
+[0.545s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox' for CMake config files
+[0.546s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_workbench_toolbox', 'cmake_prefix_path')
+[0.546s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/hook/cmake_prefix_path.ps1'
+[0.547s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/hook/cmake_prefix_path.dsv'
+[0.547s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/hook/cmake_prefix_path.sh'
+[0.548s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib'
+[0.548s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_workbench_toolbox', 'ld_library_path_lib')
+[0.548s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/hook/ld_library_path_lib.ps1'
+[0.549s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/hook/ld_library_path_lib.dsv'
+[0.549s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/hook/ld_library_path_lib.sh'
+[0.549s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/bin'
+[0.549s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib/pkgconfig/dynamixel_workbench_toolbox.pc'
+[0.549s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib/python3.10/site-packages'
+[0.549s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/bin'
+[0.550s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/package.ps1'
+[0.550s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/package.dsv'
+[0.551s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/package.sh'
+[0.551s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/package.bash'
+[0.552s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/package.zsh'
+[0.553s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/colcon-core/packages/dynamixel_workbench_toolbox)
+[0.553s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamixel_workbench_toolbox)
+[0.553s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox' for CMake module files
+[0.553s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox' for CMake config files
+[0.553s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_workbench_toolbox', 'cmake_prefix_path')
+[0.554s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/hook/cmake_prefix_path.ps1'
+[0.554s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/hook/cmake_prefix_path.dsv'
+[0.554s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/hook/cmake_prefix_path.sh'
+[0.554s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib'
+[0.554s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_workbench_toolbox', 'ld_library_path_lib')
+[0.554s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/hook/ld_library_path_lib.ps1'
+[0.554s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/hook/ld_library_path_lib.dsv'
+[0.555s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/hook/ld_library_path_lib.sh'
+[0.555s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/bin'
+[0.555s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib/pkgconfig/dynamixel_workbench_toolbox.pc'
+[0.555s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib/python3.10/site-packages'
+[0.555s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/bin'
+[0.555s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/package.ps1'
+[0.556s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/package.dsv'
+[0.556s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/package.sh'
+[0.556s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/package.bash'
+[0.556s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/package.zsh'
+[0.556s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/colcon-core/packages/dynamixel_workbench_toolbox)
+[0.557s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware' with build type 'ament_cmake'
+[0.557s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware'
+[0.557s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.557s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.569s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/dynamixel_hardware': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --build /home/parallels/ros2_ws/build/dynamixel_hardware -- -j2 -l2
+[0.645s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/dynamixel_hardware' returned '0': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --build /home/parallels/ros2_ws/build/dynamixel_hardware -- -j2 -l2
+[0.647s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/dynamixel_hardware': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --install /home/parallels/ros2_ws/build/dynamixel_hardware
+[0.657s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamixel_hardware)
+[0.658s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_hardware' for CMake module files
+[0.658s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_hardware' for CMake config files
+[0.658s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_hardware', 'cmake_prefix_path')
+[0.658s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/hook/cmake_prefix_path.ps1'
+[0.659s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/hook/cmake_prefix_path.dsv'
+[0.659s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/hook/cmake_prefix_path.sh'
+[0.659s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_hardware/lib'
+[0.659s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_hardware', 'ld_library_path_lib')
+[0.659s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/hook/ld_library_path_lib.ps1'
+[0.660s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/hook/ld_library_path_lib.dsv'
+[0.660s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/hook/ld_library_path_lib.sh'
+[0.660s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/dynamixel_hardware' returned '0': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --install /home/parallels/ros2_ws/build/dynamixel_hardware
+[0.660s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_hardware/bin'
+[0.660s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_hardware/lib/pkgconfig/dynamixel_hardware.pc'
+[0.660s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_hardware/lib/python3.10/site-packages'
+[0.661s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_hardware/bin'
+[0.661s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/package.ps1'
+[0.661s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/package.dsv'
+[0.661s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/package.sh'
+[0.661s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/package.bash'
+[0.661s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/package.zsh'
+[0.662s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/dynamixel_hardware/share/colcon-core/packages/dynamixel_hardware)
+[0.662s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamixel_hardware)
+[0.662s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_hardware' for CMake module files
+[0.662s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_hardware' for CMake config files
+[0.662s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_hardware', 'cmake_prefix_path')
+[0.662s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/hook/cmake_prefix_path.ps1'
+[0.663s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/hook/cmake_prefix_path.dsv'
+[0.663s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/hook/cmake_prefix_path.sh'
+[0.663s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_hardware/lib'
+[0.663s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_hardware', 'ld_library_path_lib')
+[0.663s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/hook/ld_library_path_lib.ps1'
+[0.663s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/hook/ld_library_path_lib.dsv'
+[0.663s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/hook/ld_library_path_lib.sh'
+[0.664s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_hardware/bin'
+[0.664s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_hardware/lib/pkgconfig/dynamixel_hardware.pc'
+[0.664s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_hardware/lib/python3.10/site-packages'
+[0.664s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_hardware/bin'
+[0.664s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/package.ps1'
+[0.664s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/package.dsv'
+[0.664s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/package.sh'
+[0.665s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/package.bash'
+[0.665s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/package.zsh'
+[0.665s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/dynamixel_hardware/share/colcon-core/packages/dynamixel_hardware)
+[0.665s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs' with build type 'ament_cmake'
+[0.665s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs'
+[0.665s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.665s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.670s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/dynamixel_workbench_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/dynamixel_workbench_msgs -- -j2 -l2
+[0.983s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/surros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/surros_msgs -- -j2 -l2
+[0.985s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/surros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/surros_msgs
+[1.032s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(surros_msgs)
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_msgs' for CMake module files
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_msgs' for CMake config files
+[1.033s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/surros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/surros_msgs
+[1.034s] Level 1:colcon.colcon_core.shell:create_environment_hook('surros_msgs', 'cmake_prefix_path')
+[1.034s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/hook/cmake_prefix_path.ps1'
+[1.034s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/hook/cmake_prefix_path.dsv'
+[1.034s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/hook/cmake_prefix_path.sh'
+[1.034s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_msgs/lib'
+[1.034s] Level 1:colcon.colcon_core.shell:create_environment_hook('surros_msgs', 'ld_library_path_lib')
+[1.034s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/hook/ld_library_path_lib.ps1'
+[1.035s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/hook/ld_library_path_lib.dsv'
+[1.035s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/hook/ld_library_path_lib.sh'
+[1.035s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_msgs/bin'
+[1.035s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_msgs/lib/pkgconfig/surros_msgs.pc'
+[1.035s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_msgs/lib/python3.10/site-packages'
+[1.035s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_msgs/bin'
+[1.035s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/package.ps1'
+[1.036s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/package.dsv'
+[1.036s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/package.sh'
+[1.036s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/package.bash'
+[1.036s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/package.zsh'
+[1.036s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/surros_msgs/share/colcon-core/packages/surros_msgs)
+[1.037s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(surros_msgs)
+[1.037s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_msgs' for CMake module files
+[1.037s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_msgs' for CMake config files
+[1.037s] Level 1:colcon.colcon_core.shell:create_environment_hook('surros_msgs', 'cmake_prefix_path')
+[1.038s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/hook/cmake_prefix_path.ps1'
+[1.038s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/hook/cmake_prefix_path.dsv'
+[1.038s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/hook/cmake_prefix_path.sh'
+[1.038s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_msgs/lib'
+[1.038s] Level 1:colcon.colcon_core.shell:create_environment_hook('surros_msgs', 'ld_library_path_lib')
+[1.038s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/hook/ld_library_path_lib.ps1'
+[1.038s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/hook/ld_library_path_lib.dsv'
+[1.038s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/hook/ld_library_path_lib.sh'
+[1.039s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_msgs/bin'
+[1.039s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_msgs/lib/pkgconfig/surros_msgs.pc'
+[1.039s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_msgs/lib/python3.10/site-packages'
+[1.040s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_msgs/bin'
+[1.040s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/package.ps1'
+[1.040s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/package.dsv'
+[1.041s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/package.sh'
+[1.041s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/package.bash'
+[1.041s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_msgs/share/surros_msgs/package.zsh'
+[1.041s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/surros_msgs/share/colcon-core/packages/surros_msgs)
+[1.041s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib' with build type 'ament_cmake'
+[1.042s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib'
+[1.042s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.042s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.053s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/surros_lib': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --build /home/parallels/ros2_ws/build/surros_lib -- -j2 -l2
+[1.161s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/surros_lib' returned '0': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --build /home/parallels/ros2_ws/build/surros_lib -- -j2 -l2
+[1.163s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/surros_lib': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --install /home/parallels/ros2_ws/build/surros_lib
+[1.175s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(surros_lib)
+[1.175s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib' for CMake module files
+[1.176s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib' for CMake config files
+[1.176s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/surros_lib' returned '0': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --install /home/parallels/ros2_ws/build/surros_lib
+[1.176s] Level 1:colcon.colcon_core.shell:create_environment_hook('surros_lib', 'cmake_prefix_path')
+[1.176s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/hook/cmake_prefix_path.ps1'
+[1.176s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/hook/cmake_prefix_path.dsv'
+[1.177s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/hook/cmake_prefix_path.sh'
+[1.177s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib/lib'
+[1.177s] Level 1:colcon.colcon_core.shell:create_environment_hook('surros_lib', 'ld_library_path_lib')
+[1.177s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/hook/ld_library_path_lib.ps1'
+[1.177s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/hook/ld_library_path_lib.dsv'
+[1.177s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/hook/ld_library_path_lib.sh'
+[1.177s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib/libexec'
+[1.178s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib/bin'
+[1.178s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib/lib/pkgconfig/surros_lib.pc'
+[1.178s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib/lib/python3.10/site-packages'
+[1.178s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib/bin'
+[1.178s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/package.ps1'
+[1.178s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/package.dsv'
+[1.178s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/package.sh'
+[1.179s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/package.bash'
+[1.179s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/package.zsh'
+[1.179s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/surros_lib/share/colcon-core/packages/surros_lib)
+[1.179s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(surros_lib)
+[1.179s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib' for CMake module files
+[1.180s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib' for CMake config files
+[1.180s] Level 1:colcon.colcon_core.shell:create_environment_hook('surros_lib', 'cmake_prefix_path')
+[1.180s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/hook/cmake_prefix_path.ps1'
+[1.180s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/hook/cmake_prefix_path.dsv'
+[1.180s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/hook/cmake_prefix_path.sh'
+[1.180s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib/lib'
+[1.180s] Level 1:colcon.colcon_core.shell:create_environment_hook('surros_lib', 'ld_library_path_lib')
+[1.181s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/hook/ld_library_path_lib.ps1'
+[1.181s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/hook/ld_library_path_lib.dsv'
+[1.181s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/hook/ld_library_path_lib.sh'
+[1.181s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib/libexec'
+[1.181s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib/bin'
+[1.181s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib/lib/pkgconfig/surros_lib.pc'
+[1.181s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib/lib/python3.10/site-packages'
+[1.181s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_lib/bin'
+[1.182s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/package.ps1'
+[1.182s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/package.dsv'
+[1.182s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/package.sh'
+[1.182s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/package.bash'
+[1.182s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_lib/share/surros_lib/package.zsh'
+[1.183s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/surros_lib/share/colcon-core/packages/surros_lib)
+[1.183s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/parallels/ros2_ws/src/rst_surros_packages/surros_config' with build type 'ament_cmake'
+[1.183s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/parallels/ros2_ws/src/rst_surros_packages/surros_config'
+[1.183s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.183s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.188s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/surros_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/surros_config -- -j2 -l2
+[1.223s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/surros_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/surros_config -- -j2 -l2
+[1.224s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/surros_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/surros_config
+[1.232s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/dynamixel_workbench_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/dynamixel_workbench_msgs -- -j2 -l2
+[1.234s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/dynamixel_workbench_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/dynamixel_workbench_msgs
+[1.236s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(surros_config)
+[1.236s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_config' for CMake module files
+[1.237s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_config' for CMake config files
+[1.237s] Level 1:colcon.colcon_core.shell:create_environment_hook('surros_config', 'cmake_prefix_path')
+[1.237s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_config/share/surros_config/hook/cmake_prefix_path.ps1'
+[1.237s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/surros_config/share/surros_config/hook/cmake_prefix_path.dsv'
+[1.237s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_config/share/surros_config/hook/cmake_prefix_path.sh'
+[1.237s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_config/bin'
+[1.237s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_config/lib/pkgconfig/surros_config.pc'
+[1.238s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_config/lib/python3.10/site-packages'
+[1.238s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_config/bin'
+[1.238s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_config/share/surros_config/package.ps1'
+[1.238s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/surros_config/share/surros_config/package.dsv'
+[1.238s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_config/share/surros_config/package.sh'
+[1.238s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_config/share/surros_config/package.bash'
+[1.239s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_config/share/surros_config/package.zsh'
+[1.239s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/surros_config/share/colcon-core/packages/surros_config)
+[1.239s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(surros_config)
+[1.239s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_config' for CMake module files
+[1.239s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_config' for CMake config files
+[1.239s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/surros_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/surros_config
+[1.240s] Level 1:colcon.colcon_core.shell:create_environment_hook('surros_config', 'cmake_prefix_path')
+[1.240s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_config/share/surros_config/hook/cmake_prefix_path.ps1'
+[1.240s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/surros_config/share/surros_config/hook/cmake_prefix_path.dsv'
+[1.240s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_config/share/surros_config/hook/cmake_prefix_path.sh'
+[1.240s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_config/bin'
+[1.240s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_config/lib/pkgconfig/surros_config.pc'
+[1.240s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_config/lib/python3.10/site-packages'
+[1.241s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_config/bin'
+[1.241s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_config/share/surros_config/package.ps1'
+[1.241s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/surros_config/share/surros_config/package.dsv'
+[1.241s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_config/share/surros_config/package.sh'
+[1.241s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_config/share/surros_config/package.bash'
+[1.242s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_config/share/surros_config/package.zsh'
+[1.242s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/surros_config/share/colcon-core/packages/surros_config)
+[1.242s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/parallels/ros2_ws/src/rst_surros_packages/surros_description' with build type 'ament_cmake'
+[1.242s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/parallels/ros2_ws/src/rst_surros_packages/surros_description'
+[1.242s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.242s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.262s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/surros_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/surros_description -- -j2 -l2
+[1.290s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamixel_workbench_msgs)
+[1.291s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs' for CMake module files
+[1.291s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/dynamixel_workbench_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/dynamixel_workbench_msgs
+[1.291s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs' for CMake config files
+[1.292s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_workbench_msgs', 'cmake_prefix_path')
+[1.292s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/hook/cmake_prefix_path.ps1'
+[1.292s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/hook/cmake_prefix_path.dsv'
+[1.293s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/hook/cmake_prefix_path.sh'
+[1.293s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib'
+[1.293s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_workbench_msgs', 'ld_library_path_lib')
+[1.293s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/hook/ld_library_path_lib.ps1'
+[1.293s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/hook/ld_library_path_lib.dsv'
+[1.293s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/hook/ld_library_path_lib.sh'
+[1.293s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/bin'
+[1.293s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib/pkgconfig/dynamixel_workbench_msgs.pc'
+[1.294s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib/python3.10/site-packages'
+[1.294s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/bin'
+[1.294s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/package.ps1'
+[1.294s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/package.dsv'
+[1.294s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/package.sh'
+[1.294s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/package.bash'
+[1.295s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/package.zsh'
+[1.295s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/colcon-core/packages/dynamixel_workbench_msgs)
+[1.295s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamixel_workbench_msgs)
+[1.295s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs' for CMake module files
+[1.295s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs' for CMake config files
+[1.296s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_workbench_msgs', 'cmake_prefix_path')
+[1.296s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/hook/cmake_prefix_path.ps1'
+[1.296s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/hook/cmake_prefix_path.dsv'
+[1.296s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/hook/cmake_prefix_path.sh'
+[1.297s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib'
+[1.297s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_workbench_msgs', 'ld_library_path_lib')
+[1.297s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/hook/ld_library_path_lib.ps1'
+[1.297s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/hook/ld_library_path_lib.dsv'
+[1.297s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/hook/ld_library_path_lib.sh'
+[1.297s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/bin'
+[1.297s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib/pkgconfig/dynamixel_workbench_msgs.pc'
+[1.297s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib/python3.10/site-packages'
+[1.297s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/bin'
+[1.298s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/package.ps1'
+[1.298s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/package.dsv'
+[1.298s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/package.sh'
+[1.298s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/package.bash'
+[1.299s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/dynamixel_workbench_msgs/package.zsh'
+[1.299s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/share/colcon-core/packages/dynamixel_workbench_msgs)
+[1.299s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/parallels/ros2_ws/src/rst_surros_packages/surros_launch' with build type 'ament_cmake'
+[1.299s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/parallels/ros2_ws/src/rst_surros_packages/surros_launch'
+[1.299s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.299s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.308s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/surros_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/surros_launch -- -j2 -l2
+[1.308s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/surros_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/surros_description -- -j2 -l2
+[1.314s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/surros_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/surros_description
+[1.325s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(surros_description)
+[1.326s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_description' for CMake module files
+[1.326s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/surros_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/surros_description
+[1.326s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_description' for CMake config files
+[1.326s] Level 1:colcon.colcon_core.shell:create_environment_hook('surros_description', 'cmake_prefix_path')
+[1.326s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_description/share/surros_description/hook/cmake_prefix_path.ps1'
+[1.326s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/surros_description/share/surros_description/hook/cmake_prefix_path.dsv'
+[1.327s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_description/share/surros_description/hook/cmake_prefix_path.sh'
+[1.327s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_description/bin'
+[1.327s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_description/lib/pkgconfig/surros_description.pc'
+[1.327s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_description/lib/python3.10/site-packages'
+[1.327s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_description/bin'
+[1.327s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_description/share/surros_description/package.ps1'
+[1.328s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/surros_description/share/surros_description/package.dsv'
+[1.328s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_description/share/surros_description/package.sh'
+[1.328s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_description/share/surros_description/package.bash'
+[1.328s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_description/share/surros_description/package.zsh'
+[1.328s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/surros_description/share/colcon-core/packages/surros_description)
+[1.328s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(surros_description)
+[1.329s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_description' for CMake module files
+[1.329s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_description' for CMake config files
+[1.329s] Level 1:colcon.colcon_core.shell:create_environment_hook('surros_description', 'cmake_prefix_path')
+[1.329s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_description/share/surros_description/hook/cmake_prefix_path.ps1'
+[1.329s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/surros_description/share/surros_description/hook/cmake_prefix_path.dsv'
+[1.329s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_description/share/surros_description/hook/cmake_prefix_path.sh'
+[1.330s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_description/bin'
+[1.330s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_description/lib/pkgconfig/surros_description.pc'
+[1.330s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_description/lib/python3.10/site-packages'
+[1.330s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_description/bin'
+[1.330s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_description/share/surros_description/package.ps1'
+[1.330s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/surros_description/share/surros_description/package.dsv'
+[1.330s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_description/share/surros_description/package.sh'
+[1.331s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_description/share/surros_description/package.bash'
+[1.331s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_description/share/surros_description/package.zsh'
+[1.331s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/surros_description/share/colcon-core/packages/surros_description)
+[1.331s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/parallels/ros2_ws/src/wp1' with build type 'ament_cmake'
+[1.331s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/parallels/ros2_ws/src/wp1'
+[1.331s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.331s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.338s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/workpackage_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_1 -- -j2 -l2
+[1.343s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/surros_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/surros_launch -- -j2 -l2
+[1.344s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/surros_launch': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/surros_launch
+[1.352s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(surros_launch)
+[1.352s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_launch' for CMake module files
+[1.353s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/surros_launch' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/surros_launch
+[1.353s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_launch' for CMake config files
+[1.354s] Level 1:colcon.colcon_core.shell:create_environment_hook('surros_launch', 'cmake_prefix_path')
+[1.354s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/hook/cmake_prefix_path.ps1'
+[1.354s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/hook/cmake_prefix_path.dsv'
+[1.355s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/hook/cmake_prefix_path.sh'
+[1.355s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_launch/bin'
+[1.355s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_launch/lib/pkgconfig/surros_launch.pc'
+[1.355s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_launch/lib/python3.10/site-packages'
+[1.355s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_launch/bin'
+[1.355s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/package.ps1'
+[1.356s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/package.dsv'
+[1.356s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/package.sh'
+[1.356s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/package.bash'
+[1.356s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/package.zsh'
+[1.356s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/surros_launch/share/colcon-core/packages/surros_launch)
+[1.357s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(surros_launch)
+[1.357s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_launch' for CMake module files
+[1.357s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_launch' for CMake config files
+[1.357s] Level 1:colcon.colcon_core.shell:create_environment_hook('surros_launch', 'cmake_prefix_path')
+[1.357s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/hook/cmake_prefix_path.ps1'
+[1.357s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/hook/cmake_prefix_path.dsv'
+[1.357s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/hook/cmake_prefix_path.sh'
+[1.358s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_launch/bin'
+[1.358s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_launch/lib/pkgconfig/surros_launch.pc'
+[1.358s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_launch/lib/python3.10/site-packages'
+[1.358s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/surros_launch/bin'
+[1.358s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/package.ps1'
+[1.358s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/package.dsv'
+[1.359s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/package.sh'
+[1.359s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/package.bash'
+[1.359s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/surros_launch/share/surros_launch/package.zsh'
+[1.359s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/surros_launch/share/colcon-core/packages/surros_launch)
+[1.359s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/parallels/ros2_ws/src/wp3' with build type 'ament_cmake'
+[1.360s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/parallels/ros2_ws/src/wp3'
+[1.360s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.360s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.368s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/workpackage_3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_3 -- -j2 -l2
+[1.444s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/workpackage_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_1 -- -j2 -l2
+[1.447s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/workpackage_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_1
+[1.459s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(workpackage_1)
+[1.459s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_1' for CMake module files
+[1.459s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_1' for CMake config files
+[1.460s] Level 1:colcon.colcon_core.shell:create_environment_hook('workpackage_1', 'cmake_prefix_path')
+[1.460s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/hook/cmake_prefix_path.ps1'
+[1.460s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/hook/cmake_prefix_path.dsv'
+[1.460s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/hook/cmake_prefix_path.sh'
+[1.460s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_1/lib'
+[1.460s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_1/bin'
+[1.460s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_1/lib/pkgconfig/workpackage_1.pc'
+[1.461s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_1/lib/python3.10/site-packages'
+[1.461s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_1/bin'
+[1.461s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/package.ps1'
+[1.461s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/package.dsv'
+[1.461s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/package.sh'
+[1.461s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/package.bash'
+[1.462s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/package.zsh'
+[1.462s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/workpackage_1/share/colcon-core/packages/workpackage_1)
+[1.462s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(workpackage_1)
+[1.462s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_1' for CMake module files
+[1.462s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/workpackage_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_1
+[1.463s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_1' for CMake config files
+[1.463s] Level 1:colcon.colcon_core.shell:create_environment_hook('workpackage_1', 'cmake_prefix_path')
+[1.463s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/hook/cmake_prefix_path.ps1'
+[1.463s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/hook/cmake_prefix_path.dsv'
+[1.463s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/hook/cmake_prefix_path.sh'
+[1.463s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_1/lib'
+[1.463s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_1/bin'
+[1.463s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_1/lib/pkgconfig/workpackage_1.pc'
+[1.464s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_1/lib/python3.10/site-packages'
+[1.464s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_1/bin'
+[1.464s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/package.ps1'
+[1.464s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/package.dsv'
+[1.464s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/package.sh'
+[1.464s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/package.bash'
+[1.465s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/package.zsh'
+[1.465s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/workpackage_1/share/colcon-core/packages/workpackage_1)
+[1.465s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/parallels/ros2_ws/src/wp4' with build type 'ament_cmake'
+[1.465s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/parallels/ros2_ws/src/wp4'
+[1.465s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.465s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.475s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/workpackage_4': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_4 -- -j2 -l2
+[17.512s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/workpackage_4' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_4 -- -j2 -l2
+[17.531s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/workpackage_4': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_4
+[17.552s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(workpackage_4)
+[17.553s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/workpackage_4' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_4
+[17.558s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_4' for CMake module files
+[17.558s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_4' for CMake config files
+[17.559s] Level 1:colcon.colcon_core.shell:create_environment_hook('workpackage_4', 'cmake_prefix_path')
+[17.560s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/hook/cmake_prefix_path.ps1'
+[17.567s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/hook/cmake_prefix_path.dsv'
+[17.569s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/hook/cmake_prefix_path.sh'
+[17.572s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_4/lib'
+[17.572s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_4/bin'
+[17.572s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_4/lib/pkgconfig/workpackage_4.pc'
+[17.574s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_4/lib/python3.10/site-packages'
+[17.575s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_4/bin'
+[17.575s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/package.ps1'
+[17.576s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/package.dsv'
+[17.577s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/package.sh'
+[17.577s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/package.bash'
+[17.580s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/package.zsh'
+[17.582s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/workpackage_4/share/colcon-core/packages/workpackage_4)
+[17.583s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(workpackage_4)
+[17.583s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_4' for CMake module files
+[17.583s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_4' for CMake config files
+[17.583s] Level 1:colcon.colcon_core.shell:create_environment_hook('workpackage_4', 'cmake_prefix_path')
+[17.583s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/hook/cmake_prefix_path.ps1'
+[17.584s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/hook/cmake_prefix_path.dsv'
+[17.584s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/hook/cmake_prefix_path.sh'
+[17.584s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_4/lib'
+[17.584s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_4/bin'
+[17.584s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_4/lib/pkgconfig/workpackage_4.pc'
+[17.585s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_4/lib/python3.10/site-packages'
+[17.585s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_4/bin'
+[17.585s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/package.ps1'
+[17.586s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/package.dsv'
+[17.586s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/package.sh'
+[17.586s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/package.bash'
+[17.586s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/package.zsh'
+[17.587s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/workpackage_4/share/colcon-core/packages/workpackage_4)
+[17.589s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench' with build type 'ament_cmake'
+[17.590s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench/dynamixel_workbench'
+[17.591s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[17.591s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[17.630s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/dynamixel_workbench': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --build /home/parallels/ros2_ws/build/dynamixel_workbench -- -j2 -l2
+[17.678s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/dynamixel_workbench' returned '0': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --build /home/parallels/ros2_ws/build/dynamixel_workbench -- -j2 -l2
+[17.681s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/dynamixel_workbench': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --install /home/parallels/ros2_ws/build/dynamixel_workbench
+[17.691s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamixel_workbench)
+[17.691s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench' for CMake module files
+[17.691s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/dynamixel_workbench' returned '0': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --install /home/parallels/ros2_ws/build/dynamixel_workbench
+[17.692s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench' for CMake config files
+[17.692s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_workbench', 'cmake_prefix_path')
+[17.692s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/hook/cmake_prefix_path.ps1'
+[17.692s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/hook/cmake_prefix_path.dsv'
+[17.692s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/hook/cmake_prefix_path.sh'
+[17.693s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench/bin'
+[17.693s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench/lib/pkgconfig/dynamixel_workbench.pc'
+[17.693s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench/lib/python3.10/site-packages'
+[17.693s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench/bin'
+[17.693s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/package.ps1'
+[17.693s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/package.dsv'
+[17.694s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/package.sh'
+[17.694s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/package.bash'
+[17.694s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/package.zsh'
+[17.694s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/dynamixel_workbench/share/colcon-core/packages/dynamixel_workbench)
+[17.694s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamixel_workbench)
+[17.695s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench' for CMake module files
+[17.695s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench' for CMake config files
+[17.695s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_workbench', 'cmake_prefix_path')
+[17.695s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/hook/cmake_prefix_path.ps1'
+[17.695s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/hook/cmake_prefix_path.dsv'
+[17.695s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/hook/cmake_prefix_path.sh'
+[17.695s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench/bin'
+[17.695s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench/lib/pkgconfig/dynamixel_workbench.pc'
+[17.696s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench/lib/python3.10/site-packages'
+[17.696s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/dynamixel_workbench/bin'
+[17.696s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/package.ps1'
+[17.696s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/package.dsv'
+[17.696s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/package.sh'
+[17.696s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/package.bash'
+[17.697s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/dynamixel_workbench/share/dynamixel_workbench/package.zsh'
+[17.697s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/dynamixel_workbench/share/colcon-core/packages/dynamixel_workbench)
+[17.698s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/hardware_interface/open_manipulator_x_description' with build type 'ament_cmake'
+[17.698s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/hardware_interface/open_manipulator_x_description'
+[17.699s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[17.699s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[17.716s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/open_manipulator_x_description': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --build /home/parallels/ros2_ws/build/open_manipulator_x_description -- -j2 -l2
+[17.779s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/open_manipulator_x_description' returned '0': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --build /home/parallels/ros2_ws/build/open_manipulator_x_description -- -j2 -l2
+[17.780s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/open_manipulator_x_description': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --install /home/parallels/ros2_ws/build/open_manipulator_x_description
+[17.793s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(open_manipulator_x_description)
+[17.794s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/open_manipulator_x_description' for CMake module files
+[17.794s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/open_manipulator_x_description' returned '0': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/lib/surros_lib /usr/bin/cmake --install /home/parallels/ros2_ws/build/open_manipulator_x_description
+[17.794s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/open_manipulator_x_description' for CMake config files
+[17.794s] Level 1:colcon.colcon_core.shell:create_environment_hook('open_manipulator_x_description', 'cmake_prefix_path')
+[17.794s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/hook/cmake_prefix_path.ps1'
+[17.795s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/hook/cmake_prefix_path.dsv'
+[17.795s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/hook/cmake_prefix_path.sh'
+[17.795s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/open_manipulator_x_description/bin'
+[17.795s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/open_manipulator_x_description/lib/pkgconfig/open_manipulator_x_description.pc'
+[17.795s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/open_manipulator_x_description/lib/python3.10/site-packages'
+[17.795s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/open_manipulator_x_description/bin'
+[17.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.ps1'
+[17.796s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.dsv'
+[17.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.sh'
+[17.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.bash'
+[17.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.zsh'
+[17.796s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/open_manipulator_x_description/share/colcon-core/packages/open_manipulator_x_description)
+[17.797s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(open_manipulator_x_description)
+[17.797s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/open_manipulator_x_description' for CMake module files
+[17.797s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/open_manipulator_x_description' for CMake config files
+[17.797s] Level 1:colcon.colcon_core.shell:create_environment_hook('open_manipulator_x_description', 'cmake_prefix_path')
+[17.798s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/hook/cmake_prefix_path.ps1'
+[17.798s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/hook/cmake_prefix_path.dsv'
+[17.798s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/hook/cmake_prefix_path.sh'
+[17.798s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/open_manipulator_x_description/bin'
+[17.798s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/open_manipulator_x_description/lib/pkgconfig/open_manipulator_x_description.pc'
+[17.798s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/open_manipulator_x_description/lib/python3.10/site-packages'
+[17.798s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/open_manipulator_x_description/bin'
+[17.799s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.ps1'
+[17.799s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.dsv'
+[17.799s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.sh'
+[17.799s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.bash'
+[17.800s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.zsh'
+[17.800s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/open_manipulator_x_description/share/colcon-core/packages/open_manipulator_x_description)
+[17.800s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/parallels/ros2_ws/src/wp2' with build type 'ament_cmake'
+[17.800s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/parallels/ros2_ws/src/wp2'
+[17.800s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[17.800s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[17.813s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/workpackage_2': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_2 -- -j2 -l2
+[17.993s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/workpackage_2' returned '0': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_2 -- -j2 -l2
+[17.994s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/workpackage_2': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_2
+[18.008s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(workpackage_2)
+[18.008s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_2' for CMake module files
+[18.008s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_2' for CMake config files
+[18.008s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/workpackage_2' returned '0': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/workpackage_3:/home/parallels/ros2_ws/install/workpackage_2:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/open_manipulator_x_description:/home/parallels/ros2_ws/install/dynamixel_workbench:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_2
+[18.008s] Level 1:colcon.colcon_core.shell:create_environment_hook('workpackage_2', 'cmake_prefix_path')
+[18.009s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/hook/cmake_prefix_path.ps1'
+[18.009s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/hook/cmake_prefix_path.dsv'
+[18.009s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/hook/cmake_prefix_path.sh'
+[18.009s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_2/lib'
+[18.009s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_2/bin'
+[18.009s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_2/lib/pkgconfig/workpackage_2.pc'
+[18.010s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_2/lib/python3.10/site-packages'
+[18.010s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_2/bin'
+[18.010s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/package.ps1'
+[18.010s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/package.dsv'
+[18.010s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/package.sh'
+[18.010s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/package.bash'
+[18.011s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/package.zsh'
+[18.011s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/workpackage_2/share/colcon-core/packages/workpackage_2)
+[18.011s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(workpackage_2)
+[18.011s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_2' for CMake module files
+[18.011s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_2' for CMake config files
+[18.012s] Level 1:colcon.colcon_core.shell:create_environment_hook('workpackage_2', 'cmake_prefix_path')
+[18.012s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/hook/cmake_prefix_path.ps1'
+[18.012s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/hook/cmake_prefix_path.dsv'
+[18.012s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/hook/cmake_prefix_path.sh'
+[18.012s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_2/lib'
+[18.012s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_2/bin'
+[18.012s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_2/lib/pkgconfig/workpackage_2.pc'
+[18.013s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_2/lib/python3.10/site-packages'
+[18.013s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_2/bin'
+[18.013s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/package.ps1'
+[18.013s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/package.dsv'
+[18.013s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/package.sh'
+[18.013s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/package.bash'
+[18.014s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/package.zsh'
+[18.014s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/workpackage_2/share/colcon-core/packages/workpackage_2)
+[35.755s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/workpackage_3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_3 -- -j2 -l2
+[35.763s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/parallels/ros2_ws/build/workpackage_3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_3
+[35.788s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(workpackage_3)
+[35.789s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_3' for CMake module files
+[35.789s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/parallels/ros2_ws/build/workpackage_3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_3
+[35.789s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_3' for CMake config files
+[35.790s] Level 1:colcon.colcon_core.shell:create_environment_hook('workpackage_3', 'cmake_prefix_path')
+[35.790s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/hook/cmake_prefix_path.ps1'
+[35.792s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/hook/cmake_prefix_path.dsv'
+[35.794s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/hook/cmake_prefix_path.sh'
+[35.795s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_3/lib'
+[35.795s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_3/bin'
+[35.795s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_3/lib/pkgconfig/workpackage_3.pc'
+[35.796s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_3/lib/python3.10/site-packages'
+[35.796s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_3/bin'
+[35.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.ps1'
+[35.797s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.dsv'
+[35.798s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.sh'
+[35.798s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.bash'
+[35.799s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.zsh'
+[35.799s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/workpackage_3/share/colcon-core/packages/workpackage_3)
+[35.800s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(workpackage_3)
+[35.800s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_3' for CMake module files
+[35.800s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_3' for CMake config files
+[35.800s] Level 1:colcon.colcon_core.shell:create_environment_hook('workpackage_3', 'cmake_prefix_path')
+[35.800s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/hook/cmake_prefix_path.ps1'
+[35.800s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/hook/cmake_prefix_path.dsv'
+[35.801s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/hook/cmake_prefix_path.sh'
+[35.801s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_3/lib'
+[35.801s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_3/bin'
+[35.801s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_3/lib/pkgconfig/workpackage_3.pc'
+[35.801s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_3/lib/python3.10/site-packages'
+[35.802s] Level 1:colcon.colcon_core.environment:checking '/home/parallels/ros2_ws/install/workpackage_3/bin'
+[35.802s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.ps1'
+[35.802s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.dsv'
+[35.802s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.sh'
+[35.802s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.bash'
+[35.802s] INFO:colcon.colcon_core.shell:Creating package script '/home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.zsh'
+[35.803s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/parallels/ros2_ws/install/workpackage_3/share/colcon-core/packages/workpackage_3)
+[35.804s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[35.805s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[35.805s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[35.806s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[35.845s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[35.845s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[35.845s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[36.070s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[36.071s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/parallels/ros2_ws/install/local_setup.ps1'
+[36.073s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/parallels/ros2_ws/install/_local_setup_util_ps1.py'
+[36.074s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/parallels/ros2_ws/install/setup.ps1'
+[36.077s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/parallels/ros2_ws/install/local_setup.sh'
+[36.078s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/parallels/ros2_ws/install/_local_setup_util_sh.py'
+[36.078s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/parallels/ros2_ws/install/setup.sh'
+[36.079s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/parallels/ros2_ws/install/local_setup.bash'
+[36.080s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/parallels/ros2_ws/install/setup.bash'
+[36.082s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/parallels/ros2_ws/install/local_setup.zsh'
+[36.083s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/parallels/ros2_ws/install/setup.zsh'

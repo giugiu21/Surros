@@ -1,0 +1,37 @@
+[ 16%] [32mBuilding CXX object CMakeFiles/robot_control.dir/src/robot_control.cpp.o[0m
+[ 33%] [32m[1mLinking CXX executable robot_control[0m
+[ 33%] Built target robot_control
+[ 50%] [32mBuilding CXX object CMakeFiles/p2p.dir/src/p2p.cpp.o[0m
+[ 66%] [32m[1mLinking CXX executable p2p[0m
+[ 66%] Built target p2p
+[ 83%] [32mBuilding CXX object CMakeFiles/house.dir/src/house.cpp.o[0m
+[100%] [32m[1mLinking CXX executable house[0m
+[100%] Built target house
+-- Install configuration: ""
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch/launch_p2p.launch.py
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch/launch_robot_control.launch.py
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch/.gitkeep
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch/launch_house.launch.py
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/robot_control
+-- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/robot_control" to ""
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/p2p
+-- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/p2p" to ""
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/house
+-- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/house" to ""
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/ament_index/resource_index/package_run_dependencies/workpackage_3
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/ament_index/resource_index/parent_prefix_path/workpackage_3
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/ament_prefix_path.sh
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/path.sh
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/path.dsv
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.bash
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.sh
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.zsh
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.dsv
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.dsv
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/ament_index/resource_index/packages/workpackage_3
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/cmake/workpackage_3Config.cmake
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/cmake/workpackage_3Config-version.cmake
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.xml

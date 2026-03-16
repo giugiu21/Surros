@@ -1,0 +1,6 @@
+Invoking command in '/home/parallels/ros2_ws/build/workpackage_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/parallels/ros2_ws/src/wp1 -DCMAKE_INSTALL_PREFIX=/home/parallels/ros2_ws/install/workpackage_1
+Invoked command in '/home/parallels/ros2_ws/build/workpackage_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/parallels/ros2_ws/src/wp1 -DCMAKE_INSTALL_PREFIX=/home/parallels/ros2_ws/install/workpackage_1
+Invoking command in '/home/parallels/ros2_ws/build/workpackage_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_1 -- -j2 -l2
+Invoked command in '/home/parallels/ros2_ws/build/workpackage_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_1 -- -j2 -l2
+Invoking command in '/home/parallels/ros2_ws/build/workpackage_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_1
+Invoked command in '/home/parallels/ros2_ws/build/workpackage_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_1

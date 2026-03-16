@@ -1,0 +1,10 @@
+/home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/uninstall.dir
+/home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/workpackage_4_uninstall.dir
+/home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/robot_control.dir
+/home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/test.dir
+/home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/edit_cache.dir
+/home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/rebuild_cache.dir
+/home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/list_install_components.dir
+/home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/install.dir
+/home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/install/local.dir
+/home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/install/strip.dir

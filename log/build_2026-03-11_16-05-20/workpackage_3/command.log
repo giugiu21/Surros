@@ -1,0 +1,2 @@
+Invoking command in '/home/parallels/ros2_ws/build/workpackage_3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/parallels/ros2_ws/src/wp3 -DCMAKE_INSTALL_PREFIX=/home/parallels/ros2_ws/install/workpackage_3
+Invoked command in '/home/parallels/ros2_ws/build/workpackage_3' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/parallels/ros2_ws/src/wp3 -DCMAKE_INSTALL_PREFIX=/home/parallels/ros2_ws/install/workpackage_3

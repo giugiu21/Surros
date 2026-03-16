@@ -1,0 +1,89 @@
+[0.005s] Invoking command in '/home/parallels/ros2_ws/build/dynamixel_hardware': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware -DCMAKE_INSTALL_PREFIX=/home/parallels/ros2_ws/install/dynamixel_hardware
+[0.049s] -- The C compiler identification is GNU 11.4.0
+[0.091s] -- The CXX compiler identification is GNU 11.4.0
+[0.096s] -- Detecting C compiler ABI info
+[0.144s] -- Detecting C compiler ABI info - done
+[0.149s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.149s] -- Detecting C compile features
+[0.149s] -- Detecting C compile features - done
+[0.151s] -- Detecting CXX compiler ABI info
+[0.210s] -- Detecting CXX compiler ABI info - done
+[0.215s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.216s] -- Detecting CXX compile features
+[0.216s] -- Detecting CXX compile features - done
+[0.217s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.316s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.368s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.405s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.408s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.416s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.424s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.434s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.463s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.469s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.611s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.646s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.684s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.689s] -- Looking for pthread.h
+[0.748s] -- Looking for pthread.h - found
+[0.749s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.818s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.819s] -- Found Threads: TRUE  
+[0.889s] -- Found rclcpp_lifecycle: 16.0.18 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[0.928s] -- Found hardware_interface: 2.53.1 (/opt/ros/humble/share/hardware_interface/cmake)
+[1.142s] -- Found dynamixel_workbench_toolbox: 2.2.3 (/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/share/dynamixel_workbench_toolbox/cmake)
+[1.156s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.261s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.262s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.262s] -- Configured cppcheck include dirs: /home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware/include
+[1.262s] -- Configured cppcheck exclude dirs and/or files: 
+[1.265s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.265s] -- Configured cpplint exclude dirs and/or files: 
+[1.266s] -- Added test 'lint_cmake' to check CMake code style
+[1.266s] -- Added test 'uncrustify' to check C / C++ code style
+[1.267s] -- Configured uncrustify additional arguments: 
+[1.267s] -- Added test 'xmllint' to check XML markup files
+[1.269s] -- Configuring done
+[1.288s] -- Generating done
+[1.295s] -- Build files have been written to: /home/parallels/ros2_ws/build/dynamixel_hardware
+[1.305s] Invoked command in '/home/parallels/ros2_ws/build/dynamixel_hardware' returned '0': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware -DCMAKE_INSTALL_PREFIX=/home/parallels/ros2_ws/install/dynamixel_hardware
+[1.305s] Invoking command in '/home/parallels/ros2_ws/build/dynamixel_hardware': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/parallels/ros2_ws/build/dynamixel_hardware -- -j2 -l2
+[1.445s] [ 50%] [32mBuilding CXX object CMakeFiles/dynamixel_hardware.dir/src/dynamixel_hardware.cpp.o[0m
+[3.154s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware/src/dynamixel_hardware.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type dynamixel_hardware::DynamixelHardware::write(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[3.154s] [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/hardware_interface/dynamixel_hardware/src/dynamixel_hardware.cpp:322:28:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kperiod[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[3.154s]   322 |   [01;35m[Kconst rclcpp::Duration & period[m[K)
+[3.154s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[3.959s] [100%] [32m[1mLinking CXX shared library libdynamixel_hardware.so[0m
+[4.069s] [100%] Built target dynamixel_hardware
+[4.077s] Invoked command in '/home/parallels/ros2_ws/build/dynamixel_hardware' returned '0': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/parallels/ros2_ws/build/dynamixel_hardware -- -j2 -l2
+[4.077s] Invoking command in '/home/parallels/ros2_ws/build/dynamixel_hardware': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/parallels/ros2_ws/build/dynamixel_hardware
+[4.083s] -- Install configuration: ""
+[4.083s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/dynamixel_hardware.xml
+[4.083s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/lib/libdynamixel_hardware.so
+[4.084s] -- Set runtime path of "/home/parallels/ros2_ws/install/dynamixel_hardware/lib/libdynamixel_hardware.so" to ""
+[4.084s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/include
+[4.084s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/include/dynamixel_hardware
+[4.084s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/include/dynamixel_hardware/dynamixel_hardware.hpp
+[4.084s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/include/dynamixel_hardware/visiblity_control.h
+[4.084s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/environment/library_path.sh
+[4.085s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/environment/library_path.dsv
+[4.085s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/ament_index/resource_index/package_run_dependencies/dynamixel_hardware
+[4.085s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/ament_index/resource_index/parent_prefix_path/dynamixel_hardware
+[4.085s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/environment/ament_prefix_path.sh
+[4.085s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/environment/ament_prefix_path.dsv
+[4.085s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/environment/path.sh
+[4.085s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/environment/path.dsv
+[4.085s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/local_setup.bash
+[4.085s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/local_setup.sh
+[4.086s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/local_setup.zsh
+[4.086s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/local_setup.dsv
+[4.086s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/package.dsv
+[4.086s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/ament_index/resource_index/packages/dynamixel_hardware
+[4.086s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/dynamixel_hardware
+[4.086s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.086s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/cmake/ament_cmake_export_libraries-extras.cmake
+[4.086s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.086s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/cmake/dynamixel_hardwareConfig.cmake
+[4.086s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/cmake/dynamixel_hardwareConfig-version.cmake
+[4.087s] -- Installing: /home/parallels/ros2_ws/install/dynamixel_hardware/share/dynamixel_hardware/package.xml
+[4.092s] Invoked command in '/home/parallels/ros2_ws/build/dynamixel_hardware' returned '0': CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox:/home/parallels/ros2_ws/install/workpackage_1:/home/parallels/ros2_ws/install/surros_msgs:/home/parallels/ros2_ws/install/surros_launch:/home/parallels/ros2_ws/install/surros_description:/home/parallels/ros2_ws/install/surros_config:/home/parallels/ros2_ws/install/dynamixel_hardware:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/dynamixel_workbench_toolbox/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/home/parallels/ros2_ws/install/dynamixel_hardware/lib:/home/parallels/ros2_ws/install/dynamixel_workbench_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/parallels/ros2_ws/build/dynamixel_hardware

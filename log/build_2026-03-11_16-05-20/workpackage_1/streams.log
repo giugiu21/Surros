@@ -1,0 +1,84 @@
+[0.013s] Invoking command in '/home/parallels/ros2_ws/build/workpackage_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/parallels/ros2_ws/src/wp1 -DCMAKE_INSTALL_PREFIX=/home/parallels/ros2_ws/install/workpackage_1
+[0.078s] -- The C compiler identification is GNU 11.4.0
+[0.116s] -- The CXX compiler identification is GNU 11.4.0
+[0.121s] -- Detecting C compiler ABI info
+[0.177s] -- Detecting C compiler ABI info - done
+[0.182s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.183s] -- Detecting C compile features
+[0.183s] -- Detecting C compile features - done
+[0.185s] -- Detecting CXX compiler ABI info
+[0.243s] -- Detecting CXX compiler ABI info - done
+[0.248s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.249s] -- Detecting CXX compile features
+[0.249s] -- Detecting CXX compile features - done
+[0.251s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.350s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.416s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.470s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.475s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.483s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.497s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.511s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.553s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.560s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.636s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.661s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.692s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.701s] -- Looking for pthread.h
+[0.760s] -- Looking for pthread.h - found
+[0.761s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.816s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.817s] -- Found Threads: TRUE  
+[0.871s] -- Found tf2_ros: 0.25.19 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.983s] -- Found tf2_eigen: 0.25.19 (/opt/ros/humble/share/tf2_eigen/cmake)
+[0.993s] -- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+[1.030s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.087s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.088s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.088s] -- Configured cppcheck include dirs: 
+[1.088s] -- Configured cppcheck exclude dirs and/or files: 
+[1.089s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.089s] -- Configured cpplint exclude dirs and/or files: 
+[1.089s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.090s] -- Added test 'lint_cmake' to check CMake code style
+[1.090s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.090s] -- Added test 'uncrustify' to check C / C++ code style
+[1.091s] -- Configured uncrustify additional arguments: 
+[1.091s] -- Added test 'xmllint' to check XML markup files
+[1.092s] -- Configuring done
+[1.102s] -- Generating done
+[1.106s] -- Build files have been written to: /home/parallels/ros2_ws/build/workpackage_1
+[1.114s] Invoked command in '/home/parallels/ros2_ws/build/workpackage_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/parallels/ros2_ws/src/wp1 -DCMAKE_INSTALL_PREFIX=/home/parallels/ros2_ws/install/workpackage_1
+[1.114s] Invoking command in '/home/parallels/ros2_ws/build/workpackage_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_1 -- -j2 -l2
+[1.171s] [ 25%] [32mBuilding CXX object CMakeFiles/frames_tf.dir/src/frames_tf.cpp.o[0m
+[1.179s] [ 50%] [32mBuilding CXX object CMakeFiles/frames_eigen.dir/src/frames_eigen.cpp.o[0m
+[7.552s] [ 75%] [32m[1mLinking CXX executable frames_eigen[0m
+[7.813s] [ 75%] Built target frames_eigen
+[8.779s] [100%] [32m[1mLinking CXX executable frames_tf[0m
+[8.967s] [100%] Built target frames_tf
+[9.034s] Invoked command in '/home/parallels/ros2_ws/build/workpackage_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_1 -- -j2 -l2
+[9.068s] Invoking command in '/home/parallels/ros2_ws/build/workpackage_1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_1
+[9.079s] -- Install configuration: ""
+[9.080s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/lib/workpackage_1/frames_tf
+[9.081s] -- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_1/lib/workpackage_1/frames_tf" to ""
+[9.081s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/lib/workpackage_1/frames_eigen
+[9.081s] -- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_1/lib/workpackage_1/frames_eigen" to ""
+[9.081s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/launch
+[9.082s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/launch/frames_tf.launch.py
+[9.082s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/launch/frames_eigen.launch.py
+[9.082s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/ament_index/resource_index/package_run_dependencies/workpackage_1
+[9.083s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/ament_index/resource_index/parent_prefix_path/workpackage_1
+[9.084s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/environment/ament_prefix_path.sh
+[9.084s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/environment/ament_prefix_path.dsv
+[9.084s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/environment/path.sh
+[9.084s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/environment/path.dsv
+[9.085s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/local_setup.bash
+[9.085s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/local_setup.sh
+[9.085s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/local_setup.zsh
+[9.085s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/local_setup.dsv
+[9.085s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/package.dsv
+[9.085s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/ament_index/resource_index/packages/workpackage_1
+[9.086s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/cmake/workpackage_1Config.cmake
+[9.086s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/cmake/workpackage_1Config-version.cmake
+[9.086s] -- Installing: /home/parallels/ros2_ws/install/workpackage_1/share/workpackage_1/package.xml
+[9.089s] Invoked command in '/home/parallels/ros2_ws/build/workpackage_1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_1

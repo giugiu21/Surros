@@ -1,0 +1,40 @@
+[35m[1mConsolidate compiler generated dependencies of target surros_lib[0m
+[ 60%] Built target surros_lib
+[35m[1mConsolidate compiler generated dependencies of target robot_node[0m
+[100%] Built target robot_node
+-- Install configuration: ""
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/lib/surros_lib
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/environment/library_path.sh
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/environment/library_path.dsv
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/lib/libsurros_lib.so
+-- Set runtime path of "/home/parallels/ros2_ws/install/surros_lib/lib/libsurros_lib.so" to ""
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/lib/robot_node
+-- Set runtime path of "/home/parallels/ros2_ws/install/surros_lib/lib/robot_node" to ""
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/libexec/surros_lib/robot_node
+-- Set runtime path of "/home/parallels/ros2_ws/install/surros_lib/libexec/surros_lib/robot_node" to ""
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/lib/surros_lib/robot_node
+-- Set runtime path of "/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib/robot_node" to ""
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/include
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/include/surros_lib
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/include/surros_lib/misc.h
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/include/surros_lib/types.h
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/include/surros_lib/surros_interface.h
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/include/surros_lib/kinematics.h
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/environment/surros_lib_library_path.sh
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/ament_index/resource_index/package_run_dependencies/surros_lib
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/ament_index/resource_index/parent_prefix_path/surros_lib
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/environment/ament_prefix_path.sh
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/environment/ament_prefix_path.dsv
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/environment/path.sh
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/environment/path.dsv
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/local_setup.bash
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/local_setup.sh
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/local_setup.zsh
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/local_setup.dsv
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/package.dsv
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/ament_index/resource_index/packages/surros_lib
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/cmake/surros_libConfig.cmake
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/cmake/surros_libConfig-version.cmake
+-- Installing: /home/parallels/ros2_ws/install/surros_lib/share/surros_lib/package.xml

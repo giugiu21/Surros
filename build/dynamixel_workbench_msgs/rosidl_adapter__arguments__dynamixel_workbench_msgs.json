@@ -1,0 +1,25 @@
+{
+  "package_name": "dynamixel_workbench_msgs",
+  "non_idl_tuples": [
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/AX.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/EX.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/MX.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/MX2.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/MX2Ext.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/MXExt.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/PRO.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/PROExt.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/RX.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/XH.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/XL.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/XL320.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/XM.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/XMExt.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/DynamixelState.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/DynamixelStateList.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/DynamixelInfo.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:msg/DynamixelLoadInfo.msg",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:srv/GetDynamixelInfo.srv",
+    "/home/parallels/ros2_ws/src/rst_surros_packages/robot_harware_interface/dynamixel-workbench-msgs/dynamixel_workbench_msgs:srv/DynamixelCommand.srv"
+  ]
+}

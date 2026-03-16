@@ -1,0 +1,45 @@
+[01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/kinematics.cpp:[m[K In member function ‘[01m[Kvoid robot::KinematicModel::computeJacobian(const Eigen::Ref<const Eigen::Matrix<double, 5, 1> >&, robot::RobotJacobian&, std::shared_ptr<tf2_ros::Buffer>) const[m[K’:
+[01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/kinematics.cpp:94:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kjoint_values[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   94 | Model::computeJacobian([01;35m[Kconst Eigen::Ref<const JointVector>& joint_values[m[K, RobotJacobian& jacobian, std::shared_ptr<tf2_ros::Buffer> _tf_buffer) const
+      |                        [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+
+[01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/surros_interface.cpp:[m[K In member function ‘[01m[Kvoid robot::SurrosControl::setJoints(const Eigen::Ref<const Eigen::Matrix<double, 5, 1> >&, const Eigen::Ref<const Eigen::Matrix<double, 5, 1> >&, bool, bool)[m[K’:
+[01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/surros_interface.cpp:304:125:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krelative[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  304 | void SurrosControl::setJoints(const Eigen::Ref<const JointVector>& values, const Eigen::Ref<const JointVector>& speed, [01;35m[Kbool relative[m[K, bool blocking)
+      |                                                                                                                        [01;35m[K~~~~~^~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/include/surros_lib/surros_interface.h:95[m[K,
+                 from [01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/surros_interface.cpp:5[m[K:
+[01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/surros_interface.cpp:[m[K In member function ‘[01m[Kvoid robot::SurrosControl::printTrajectory(const JointTrajectory&)[m[K’:
+[01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/surros_interface.cpp:713:38:[m[K [01;35m[Kwarning: [m[Kzero-length gnu_printf format string [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-zero-length-Wformat-zero-length]8;;[m[K]
+  713 |     RCLCPP_INFO(node_->get_logger(), [01;35m[K""[m[K);  // add blank line
+      |                                      [01;35m[K^~[m[K
+[01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/surros_interface.cpp:734:38:[m[K [01;35m[Kwarning: [m[Kzero-length gnu_printf format string [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-zero-length-Wformat-zero-length]8;;[m[K]
+  734 |     RCLCPP_INFO(node_->get_logger(), [01;35m[K""[m[K);  // add blank line
+      |                                      [01;35m[K^~[m[K
+[01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/surros_interface.cpp:750:38:[m[K [01;35m[Kwarning: [m[Kzero-length gnu_printf format string [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-zero-length-Wformat-zero-length]8;;[m[K]
+  750 |     RCLCPP_INFO(node_->get_logger(), [01;35m[K""[m[K);  // add blank line
+      |                                      [01;35m[K^~[m[K
+[01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/main.cpp:[m[K In function ‘[01m[Kvoid task_2_1(std::shared_ptr<robot::SurrosControl>&)[m[K’:
+[01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/main.cpp:46:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kpsi1[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   46 |     double [01;35m[Kpsi1[m[K = M_PI_2;
+      |            [01;35m[K^~~~[m[K
+[01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/main.cpp:47:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kpsi2[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   47 |     double [01;35m[Kpsi2[m[K = -M_PI_2;
+      |            [01;35m[K^~~~[m[K
+[01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/main.cpp:51:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kphi1[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   51 |     double [01;35m[Kphi1[m[K = 0.0;
+      |            [01;35m[K^~~~[m[K
+[01m[K/home/parallels/ros2_ws/src/rst_surros_packages/surros_lib/src/main.cpp:52:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kphi2[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   52 |     double [01;35m[Kphi2[m[K = 0.0;
+      |            [01;35m[K^~~~[m[K

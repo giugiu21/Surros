@@ -1,0 +1,27 @@
+[0.036s] Invoking command in '/home/parallels/ros2_ws/build/workpackage_3': AMENT_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib PYTHONPATH=/home/parallels/ros2_ws/install/surros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_3 -- -j2 -l2
+[0.093s] [35m[1mConsolidate compiler generated dependencies of target robot_control[0m
+[0.109s] [100%] Built target robot_control
+[0.116s] Invoked command in '/home/parallels/ros2_ws/build/workpackage_3' returned '0': AMENT_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib PYTHONPATH=/home/parallels/ros2_ws/install/surros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_3 -- -j2 -l2
+[0.118s] Invoking command in '/home/parallels/ros2_ws/build/workpackage_3': AMENT_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib PYTHONPATH=/home/parallels/ros2_ws/install/surros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_3
+[0.127s] -- Install configuration: ""
+[0.127s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch
+[0.128s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch/launch_robot_control.launch.py
+[0.128s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch/.gitkeep
+[0.128s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3
+[0.129s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/robot_control
+[0.129s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/ament_index/resource_index/package_run_dependencies/workpackage_3
+[0.129s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/ament_index/resource_index/parent_prefix_path/workpackage_3
+[0.129s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/ament_prefix_path.sh
+[0.129s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/ament_prefix_path.dsv
+[0.129s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/path.sh
+[0.129s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/path.dsv
+[0.130s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.bash
+[0.130s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.sh
+[0.130s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.zsh
+[0.130s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.dsv
+[0.130s] -- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.dsv
+[0.130s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/ament_index/resource_index/packages/workpackage_3
+[0.130s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/cmake/workpackage_3Config.cmake
+[0.131s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/cmake/workpackage_3Config-version.cmake
+[0.131s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.xml
+[0.133s] Invoked command in '/home/parallels/ros2_ws/build/workpackage_3' returned '0': AMENT_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/parallels/ros2_ws/install/surros_lib:/home/parallels/ros2_ws/install/surros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/parallels/ros2_ws/install/surros_lib/lib:/home/parallels/ros2_ws/install/surros_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/home/parallels/ros2_ws/install/surros_lib/lib/surros_lib PYTHONPATH=/home/parallels/ros2_ws/install/surros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_3
