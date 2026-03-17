@@ -1,6 +1,8 @@
+/home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/launch/launch_stacking.launch.py
 /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/launch/launch_robot_control.launch.py
 /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/launch/.gitkeep
 /home/parallels/ros2_ws/install/workpackage_4/lib/workpackage_4/robot_control
+/home/parallels/ros2_ws/install/workpackage_4/lib/workpackage_4/stacking
 /home/parallels/ros2_ws/install/workpackage_4/share/ament_index/resource_index/package_run_dependencies/workpackage_4
 /home/parallels/ros2_ws/install/workpackage_4/share/ament_index/resource_index/parent_prefix_path/workpackage_4
 /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/environment/ament_prefix_path.sh

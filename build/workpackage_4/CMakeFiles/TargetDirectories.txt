@@ -1,6 +1,7 @@
 /home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/uninstall.dir
 /home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/workpackage_4_uninstall.dir
 /home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/robot_control.dir
+/home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/stacking.dir
 /home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/test.dir
 /home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/edit_cache.dir
 /home/parallels/ros2_ws/build/workpackage_4/CMakeFiles/rebuild_cache.dir

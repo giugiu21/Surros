@@ -210,6 +210,19 @@ robot_control/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_control.dir/build.make CMakeFiles/robot_control.dir/build
 .PHONY : robot_control/fast
 
+#=============================================================================
+# Target rules for targets named stacking
+
+# Build rule for target.
+stacking: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 stacking
+.PHONY : stacking
+
+# fast build rule for target.
+stacking/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stacking.dir/build.make CMakeFiles/stacking.dir/build
+.PHONY : stacking/fast
+
 src/robot_control.o: src/robot_control.cpp.o
 .PHONY : src/robot_control.o
 
@@ -234,6 +247,30 @@ src/robot_control.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_control.dir/build.make CMakeFiles/robot_control.dir/src/robot_control.cpp.s
 .PHONY : src/robot_control.cpp.s
 
+src/stacking.o: src/stacking.cpp.o
+.PHONY : src/stacking.o
+
+# target to build an object file
+src/stacking.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stacking.dir/build.make CMakeFiles/stacking.dir/src/stacking.cpp.o
+.PHONY : src/stacking.cpp.o
+
+src/stacking.i: src/stacking.cpp.i
+.PHONY : src/stacking.i
+
+# target to preprocess a source file
+src/stacking.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stacking.dir/build.make CMakeFiles/stacking.dir/src/stacking.cpp.i
+.PHONY : src/stacking.cpp.i
+
+src/stacking.s: src/stacking.cpp.s
+.PHONY : src/stacking.s
+
+# target to generate assembly for a file
+src/stacking.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stacking.dir/build.make CMakeFiles/stacking.dir/src/stacking.cpp.s
+.PHONY : src/stacking.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -250,9 +287,13 @@ help:
 	@echo "... uninstall"
 	@echo "... workpackage_4_uninstall"
 	@echo "... robot_control"
+	@echo "... stacking"
 	@echo "... src/robot_control.o"
 	@echo "... src/robot_control.i"
 	@echo "... src/robot_control.s"
+	@echo "... src/stacking.o"
+	@echo "... src/stacking.i"
+	@echo "... src/stacking.s"
 .PHONY : help
 
 

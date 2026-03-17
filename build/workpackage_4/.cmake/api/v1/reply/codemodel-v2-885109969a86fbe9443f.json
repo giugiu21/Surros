@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-0e43577be63e5786acda.json",
+					"jsonFile" : "directory-.-c20e2936c1668a55ef72.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.12"
@@ -18,7 +18,8 @@
 					[
 						0,
 						1,
-						2
+						2,
+						3
 					]
 				}
 			],
@@ -35,7 +36,8 @@
 					[
 						0,
 						1,
-						2
+						2,
+						3
 					]
 				}
 			],
@@ -44,8 +46,15 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "robot_control::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-robot_control-8e0c25d090418d38a719.json",
+					"jsonFile" : "target-robot_control-12653fcfab6d6114f6ca.json",
 					"name" : "robot_control",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "stacking::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-stacking-6b8df525c2dd648f4342.json",
+					"name" : "stacking",
 					"projectIndex" : 0
 				},
 				{

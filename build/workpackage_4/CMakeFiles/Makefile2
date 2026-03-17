@@ -64,6 +64,7 @@ CMAKE_BINARY_DIR = /home/parallels/ros2_ws/build/workpackage_4
 
 # The main recursive "all" target.
 all: CMakeFiles/robot_control.dir/all
+all: CMakeFiles/stacking.dir/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -74,6 +75,7 @@ preinstall:
 clean: CMakeFiles/uninstall.dir/clean
 clean: CMakeFiles/workpackage_4_uninstall.dir/clean
 clean: CMakeFiles/robot_control.dir/clean
+clean: CMakeFiles/stacking.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -153,6 +155,32 @@ robot_control: CMakeFiles/robot_control.dir/rule
 CMakeFiles/robot_control.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_control.dir/build.make CMakeFiles/robot_control.dir/clean
 .PHONY : CMakeFiles/robot_control.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/stacking.dir
+
+# All Build rule for target.
+CMakeFiles/stacking.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stacking.dir/build.make CMakeFiles/stacking.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stacking.dir/build.make CMakeFiles/stacking.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/parallels/ros2_ws/build/workpackage_4/CMakeFiles --progress-num=3,4 "Built target stacking"
+.PHONY : CMakeFiles/stacking.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/stacking.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/parallels/ros2_ws/build/workpackage_4/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/stacking.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/parallels/ros2_ws/build/workpackage_4/CMakeFiles 0
+.PHONY : CMakeFiles/stacking.dir/rule
+
+# Convenience name for target.
+stacking: CMakeFiles/stacking.dir/rule
+.PHONY : stacking
+
+# clean rule for target.
+CMakeFiles/stacking.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stacking.dir/build.make CMakeFiles/stacking.dir/clean
+.PHONY : CMakeFiles/stacking.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.
