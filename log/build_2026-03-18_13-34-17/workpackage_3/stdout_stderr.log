@@ -1,0 +1,28 @@
+[ 33%] Built target p2p
+[ 66%] Built target robot_control
+[100%] Built target house
+-- Install configuration: ""
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch/launch_p2p.launch.py
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch/launch_robot_control.launch.py
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch/.gitkeep
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/launch/launch_house.launch.py
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/robot_control
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/p2p
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/lib/workpackage_3/house
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/ament_index/resource_index/package_run_dependencies/workpackage_3
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/ament_index/resource_index/parent_prefix_path/workpackage_3
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/ament_prefix_path.sh
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/path.sh
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/environment/path.dsv
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.bash
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.sh
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.zsh
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/local_setup.dsv
+-- Installing: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.dsv
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/ament_index/resource_index/packages/workpackage_3
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/cmake/workpackage_3Config.cmake
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/cmake/workpackage_3Config-version.cmake
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_3/share/workpackage_3/package.xml

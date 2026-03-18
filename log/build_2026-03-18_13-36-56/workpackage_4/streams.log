@@ -1,0 +1,35 @@
+[0.005s] Invoking command in '/home/parallels/ros2_ws/build/workpackage_4': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_4 -- -j2 -l2
+[0.074s] [ 25%] [32mBuilding CXX object CMakeFiles/robot_control.dir/src/robot_control.cpp.o[0m
+[16.548s] [ 50%] [32m[1mLinking CXX executable robot_control[0m
+[17.511s] [ 50%] Built target robot_control
+[17.570s] [ 75%] [32mBuilding CXX object CMakeFiles/stacking.dir/src/stacking.cpp.o[0m
+[30.142s] [100%] [32m[1mLinking CXX executable stacking[0m
+[30.876s] [100%] Built target stacking
+[30.901s] Invoked command in '/home/parallels/ros2_ws/build/workpackage_4' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/parallels/ros2_ws/build/workpackage_4 -- -j2 -l2
+[30.903s] Invoking command in '/home/parallels/ros2_ws/build/workpackage_4': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_4
+[30.907s] -- Install configuration: ""
+[30.908s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/launch
+[30.908s] -- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/launch/launch_stacking.launch.py
+[30.908s] -- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/launch/launch_robot_control.launch.py
+[30.908s] -- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/launch/.gitkeep
+[30.909s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_4/lib/workpackage_4
+[30.910s] -- Installing: /home/parallels/ros2_ws/install/workpackage_4/lib/workpackage_4/robot_control
+[30.911s] -- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_4/lib/workpackage_4/robot_control" to ""
+[30.911s] -- Installing: /home/parallels/ros2_ws/install/workpackage_4/lib/workpackage_4/stacking
+[30.912s] -- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_4/lib/workpackage_4/stacking" to ""
+[30.912s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_4/share/ament_index/resource_index/package_run_dependencies/workpackage_4
+[30.912s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_4/share/ament_index/resource_index/parent_prefix_path/workpackage_4
+[30.912s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/environment/ament_prefix_path.sh
+[30.913s] -- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/environment/ament_prefix_path.dsv
+[30.913s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/environment/path.sh
+[30.913s] -- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/environment/path.dsv
+[30.913s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/local_setup.bash
+[30.913s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/local_setup.sh
+[30.913s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/local_setup.zsh
+[30.913s] -- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/local_setup.dsv
+[30.913s] -- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/package.dsv
+[30.914s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_4/share/ament_index/resource_index/packages/workpackage_4
+[30.914s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/cmake/workpackage_4Config.cmake
+[30.914s] -- Up-to-date: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/cmake/workpackage_4Config-version.cmake
+[30.914s] -- Installing: /home/parallels/ros2_ws/install/workpackage_4/share/workpackage_4/package.xml
+[30.916s] Invoked command in '/home/parallels/ros2_ws/build/workpackage_4' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/parallels/ros2_ws/build/workpackage_4

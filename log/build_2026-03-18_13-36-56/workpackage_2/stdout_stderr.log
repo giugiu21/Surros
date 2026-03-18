@@ -1,0 +1,38 @@
+[ 16%] [32mBuilding CXX object CMakeFiles/exercise1.dir/src/exercise1.cpp.o[0m
+[ 33%] [32m[1mLinking CXX executable exercise1[0m
+[ 33%] Built target exercise1
+[ 50%] [32mBuilding CXX object CMakeFiles/exercise2.dir/src/exercise2.cpp.o[0m
+[ 66%] [32m[1mLinking CXX executable exercise2[0m
+[ 66%] Built target exercise2
+[35m[1mConsolidate compiler generated dependencies of target exercise3[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/exercise3.dir/src/exercise3.cpp.o[0m
+[100%] [32m[1mLinking CXX executable exercise3[0m
+[100%] Built target exercise3
+-- Install configuration: ""
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/launch
+-- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/launch/launch_robot_control.launch.py
+-- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/launch/launch_exercise2.launch.py
+-- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/launch/launch_exercise3.launch.py
+-- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/launch/.gitkeep
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_2/lib/workpackage_2
+-- Installing: /home/parallels/ros2_ws/install/workpackage_2/lib/workpackage_2/exercise1
+-- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_2/lib/workpackage_2/exercise1" to ""
+-- Installing: /home/parallels/ros2_ws/install/workpackage_2/lib/workpackage_2/exercise2
+-- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_2/lib/workpackage_2/exercise2" to ""
+-- Installing: /home/parallels/ros2_ws/install/workpackage_2/lib/workpackage_2/exercise3
+-- Set runtime path of "/home/parallels/ros2_ws/install/workpackage_2/lib/workpackage_2/exercise3" to ""
+-- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/ament_index/resource_index/package_run_dependencies/workpackage_2
+-- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/ament_index/resource_index/parent_prefix_path/workpackage_2
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/environment/ament_prefix_path.sh
+-- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/environment/path.sh
+-- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/environment/path.dsv
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/local_setup.bash
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/local_setup.sh
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/local_setup.zsh
+-- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/local_setup.dsv
+-- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/package.dsv
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_2/share/ament_index/resource_index/packages/workpackage_2
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/cmake/workpackage_2Config.cmake
+-- Up-to-date: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/cmake/workpackage_2Config-version.cmake
+-- Installing: /home/parallels/ros2_ws/install/workpackage_2/share/workpackage_2/package.xml
